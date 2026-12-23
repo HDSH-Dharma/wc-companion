@@ -6,9 +6,22 @@ Penelitian awal: bisakah AI menilai dari satu foto apakah ada cukup tempat bagi 
 
 Pertanyaan ini penting bagi penyandang spina bifida dan orang lain yang butuh bantuan di toilet, terutama ketika yang tersedia sebelum datang hanya foto.
 
-> Status: uji awal. Audit terakhir memutuskan rancangannya **belum siap** dikunci sebagai penelitian utama (`laporan/audit-versi-5.md`). Satu dari dua temuan beratnya sudah ditangani di uji 4. Jangan dipakai mengambil keputusan nyata.
+> Status: uji awal. Audit terakhir memutuskan rancangannya **belum siap** dikunci sebagai penelitian utama (`laporan/audit-versi-5.md`). Kedua temuan beratnya sudah ditangani di uji 4 dan 5, tetapi belum diaudit ulang. Jangan dipakai mengambil keputusan nyata.
 
 ## Hasil sejauh ini
+
+Uji 5 yang terbaru, 41 foto dengan arti "cukup" yang ketat: seluruh lantai di samping dudukan kloset kosong, 60 x 70 cm. Tiap sel berisi ulangan 1 dan 2.
+
+| | Opus | Sonnet |
+|---|---|---|
+| Salah bilang "cukup" | 0 dan 0 dari 25 | 1 dan 1 dari 25 |
+| Benar kalau yakin | 36 dari 38, 33 dari 36 | 32 dari 35, 30 dari 33 |
+| Mengenali yang cukup | 13 dan 12 dari 16 | 12 dan 12 dari 16 |
+| Lolos syarat | ya | ya |
+
+Titik butanya kaca shower: di dua foto yang areanya tertutup kaca, kedua model bilang cukup. Batas atas 95% kesalahan Opus masih 13%. Selengkapnya di `laporan/uji-5.md`.
+
+### Uji sebelumnya
 
 Uji 3, 35 foto dari 34 kamar mandi rumah, kunci ukurannya diperiksa manusia:
 
@@ -37,9 +50,10 @@ Cara membacanya dengan hati-hati:
 
 ## Isi
 
-- `laporan/`: rancangan penelitian, laporan keempat uji, dua audit, dan log bacaan.
+- `laporan/`: rancangan penelitian, laporan kelima uji, dua audit, dan log bacaan.
 - `data/uji1`, `data/uji2`, `data/uji3`: aturan yang dikunci sebelum AI menjawab, kunci ukuran, jawaban AI, dan penilaian manusia.
 - `data/uji4`: ukuran semua rekaman dengan dua arti "cukup", ruangan kembar, dan aturan pembanding orang awam.
+- `data/uji5`: aturan, kunci, penilaian manusia, dan jawaban AI dengan arti yang ketat.
 - `data/*.jsonl`: ukuran semua kamar mandi di data sumber.
 - `skrip/`: pengukuran dari model 3D, pemilihan foto, dan penghitungan skor.
 - `lembar-cek/`: halaman yang dipakai manusia untuk memeriksa kunci.
@@ -60,6 +74,10 @@ python3 skrip/skor3.py opus sonnet
 python3 skrip/skor4.py
 ```
 
+```bash
+python3 skrip/skor5.py opus sonnet
+```
+
 ## Mengukur ulang dari data sumber
 
 Model 3D diunduh otomatis dari ARKitScenes, lalu dihapus setelah diukur. Pemilihan foto juga butuh `ffmpeg`.
@@ -68,7 +86,7 @@ Model 3D diunduh otomatis dari ARKitScenes, lalu dihapus setelah diukur. Pemilih
 mkdir -p data/tmp && python3 skrip/berdiri_semua.py
 ```
 
-Skrip itu menimpa `data/berdiri_semua.jsonl`. Ukuran uji 4 dibuat dengan `skrip/kunci4.py`, yang menimpa `data/uji4/ukuran.jsonl`.
+Skrip itu menimpa `data/berdiri_semua.jsonl`. Ukuran uji 4 dibuat dengan `skrip/kunci4.py`, yang menimpa `data/uji4/ukuran.jsonl`. Untuk uji 5, jalankan `skrip/simpan_titik.py`, lalu `skrip/kunci6.py`.
 
 ## Yang perlu diketahui
 
@@ -76,4 +94,4 @@ Skrip itu menimpa `data/berdiri_semua.jsonl`. Ukuran uji 4 dibuat dengan `skrip/
 - Data sumbernya [ARKitScenes](https://github.com/apple/ARKitScenes) dari Apple. Periksa lisensinya sebelum dipakai, terutama untuk tujuan komersial.
 - Nama versi lengkap model dihapus dari `data/uji3/ATURAN.md`, jadi hash berkas itu tidak lagi cocok dengan `beku.txt` dan `beku_ai3.txt`. Lokasi folder di skrip juga disesuaikan, jadi hash skrip pun berbeda.
 - Pemeriksa kuncinya satu orang, dan pembanding orang awam belum ada.
-- Kunci untuk lembar orang awam (`peta_teman.json`) belum dibuka supaya jawabannya tidak bocor. Hash-nya sudah ada di `data/uji4/beku.txt`, dan `skrip/skor_teman.py` baru jalan setelah berkas itu menyusul.
+- Kunci untuk lembar orang awam (`peta_teman.json`) belum dibuka supaya jawabannya tidak bocor. Hash-nya sudah ada di `data/uji5/beku.txt`, dan `skrip/skor_teman5.py` baru jalan setelah berkas itu menyusul. Versi uji 4 (`skor_teman.py`) sudah digantikan dan tidak pernah diisi.

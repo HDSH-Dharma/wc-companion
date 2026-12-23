@@ -9,3 +9,7 @@ data/uji*/foto*/
 *.npz
 data/uji4/kembar*.png
 data/uji4/peta_teman.json
+data/uji5/titik/
+data/uji5/*.png
+data/uji5/peta_teman.json
+lembar-cek-uji5/

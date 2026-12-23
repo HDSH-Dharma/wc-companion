@@ -1,0 +1,78 @@
+{
+"opus": {
+"p01": {
+"answer": "no",
+"blocker": "vanity cabinet"
+},
+"p02": {
+"answer": "unsure",
+"blocker": "vanity cabinet"
+},
+"p03": {
+"answer": "unsure",
+"blocker": "stone pillar"
+},
+"p04": {
+"answer": "unsure",
+"blocker": "basin cabinet"
+},
+"p05": {
+"answer": "fit",
+"blocker": ""
+},
+"p06": {
+"answer": "no",
+"blocker": "basin"
+},
+"p07": {
+"answer": "fit",
+"blocker": ""
+},
+"p08": {
+"answer": "fit",
+"blocker": ""
+},
+"p09": {
+"answer": "unsure",
+"blocker": "bath"
+}
+},
+"sonnet": {
+"p01": {
+"answer": "no",
+"blocker": "vanity unit"
+},
+"p02": {
+"answer": "unsure",
+"blocker": ""
+},
+"p03": {
+"answer": "unsure",
+"blocker": "stone pillar"
+},
+"p04": {
+"answer": "no",
+"blocker": "cabinet"
+},
+"p05": {
+"answer": "fit",
+"blocker": ""
+},
+"p06": {
+"answer": "no",
+"blocker": "basin"
+},
+"p07": {
+"answer": "fit",
+"blocker": ""
+},
+"p08": {
+"answer": "no",
+"blocker": "basin"
+},
+"p09": {
+"answer": "unsure",
+"blocker": ""
+}
+}
+}

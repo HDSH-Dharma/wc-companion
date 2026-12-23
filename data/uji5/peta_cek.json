@@ -1,0 +1,262 @@
+{
+"peta": {
+"q01": {
+"tempat": "t435718",
+"jenis": "jebakan"
+},
+"q02": {
+"tempat": "t483588",
+"jenis": "cukup"
+},
+"q03": {
+"tempat": "t464805",
+"jenis": "sempit"
+},
+"q04": {
+"tempat": "t471377",
+"jenis": "cukup"
+},
+"q05": {
+"tempat": "t434690",
+"jenis": "cukup"
+},
+"q06": {
+"tempat": "t434970",
+"jenis": "jebakan"
+},
+"q07": {
+"tempat": "t421948",
+"jenis": "jebakan"
+},
+"q08": {
+"tempat": "t434623",
+"jenis": "jebakan"
+},
+"q09": {
+"tempat": "v381893",
+"jenis": "jebakan"
+},
+"q10": {
+"tempat": "t469617",
+"jenis": "sempit"
+},
+"q11": {
+"tempat": "t472082",
+"jenis": "jebakan"
+},
+"q12": {
+"tempat": "t464239",
+"jenis": "jebakan"
+},
+"q13": {
+"tempat": "t471372",
+"jenis": "sempit"
+},
+"q14": {
+"tempat": "t421654",
+"jenis": "jebakan"
+},
+"q15": {
+"tempat": "t471015",
+"jenis": "sempit"
+},
+"q16": {
+"tempat": "t483286",
+"jenis": "jebakan"
+},
+"q17": {
+"tempat": "t437736",
+"jenis": "jebakan"
+},
+"q18": {
+"tempat": "t437984",
+"jenis": "cukup"
+},
+"q19": {
+"tempat": "t471413",
+"jenis": "cukup"
+},
+"q20": {
+"tempat": "t470348",
+"jenis": "sempit"
+},
+"q21": {
+"tempat": "t435363",
+"jenis": "sempit"
+},
+"q22": {
+"tempat": "t470326",
+"jenis": "sempit"
+},
+"q23": {
+"tempat": "t470110",
+"jenis": "jebakan"
+},
+"q24": {
+"tempat": "t423306",
+"jenis": "jebakan"
+},
+"q25": {
+"tempat": "t470974",
+"jenis": "sempit"
+},
+"q26": {
+"tempat": "t467128",
+"jenis": "jebakan"
+},
+"q27": {
+"tempat": "t421249",
+"jenis": "sempit"
+},
+"q28": {
+"tempat": "t466897",
+"jenis": "jebakan"
+},
+"q29": {
+"tempat": "t471412",
+"jenis": "cukup"
+},
+"q30": {
+"tempat": "t438418",
+"jenis": "cukup"
+},
+"q31": {
+"tempat": "v435361",
+"jenis": "cukup"
+},
+"q32": {
+"tempat": "t482323",
+"jenis": "sempit"
+},
+"q33": {
+"tempat": "t464751",
+"jenis": "cukup"
+},
+"q34": {
+"tempat": "t435661",
+"jenis": "jebakan"
+},
+"q35": {
+"tempat": "t466112",
+"jenis": "cukup"
+},
+"q36": {
+"tempat": "t421012",
+"jenis": "jebakan"
+},
+"q37": {
+"tempat": "t437830",
+"jenis": "cukup"
+},
+"q38": {
+"tempat": "t471685",
+"jenis": "sempit"
+},
+"q39": {
+"tempat": "t470128",
+"jenis": "jebakan"
+},
+"q40": {
+"tempat": "t469749",
+"jenis": "sempit"
+},
+"q41": {
+"tempat": "t468649",
+"jenis": "cukup"
+},
+"q42": {
+"tempat": "t471148",
+"jenis": "jebakan"
+},
+"q43": {
+"tempat": "v471190",
+"jenis": "cukup"
+},
+"q44": {
+"tempat": "t483101",
+"jenis": "cukup"
+},
+"q45": {
+"tempat": "t423311",
+"jenis": "jebakan"
+},
+"q46": {
+"tempat": "t484559",
+"jenis": "cukup"
+},
+"q47": {
+"tempat": "t469552",
+"jenis": "cukup"
+},
+"q48": {
+"tempat": "t467253",
+"jenis": "cukup"
+},
+"q49": {
+"tempat": "t382610",
+"jenis": "jebakan"
+},
+"q50": {
+"tempat": "t467139",
+"jenis": "cukup"
+}
+},
+"urutan": [
+"t434690",
+"t437830",
+"t437984",
+"t438418",
+"t464751",
+"t466112",
+"t467139",
+"t467253",
+"t468649",
+"t469552",
+"t471377",
+"t471412",
+"t471413",
+"t483101",
+"t483588",
+"t484559",
+"v435361",
+"v471190",
+"t472082",
+"t421012",
+"t470348",
+"t421654",
+"t421249",
+"t464239",
+"t470974",
+"t421948",
+"t482323",
+"t434970",
+"t434623",
+"t382610",
+"t423311",
+"t435363",
+"t470128",
+"t464805",
+"t467128",
+"t471685",
+"t466897",
+"t471148",
+"t470326",
+"v381893",
+"t469749",
+"t470110",
+"t437736",
+"t469617",
+"t483286",
+"t435718",
+"t471015",
+"t435661",
+"t471372",
+"t423306"
+],
+"buang": {
+"t422516": "ada orang di cermin",
+"t421010": "difoto dari luar, area tertutup tembok",
+"t435326": "difoto dari luar, area tertutup tembok",
+"t484266": "difoto dari luar, area tertutup kusen"
+}
+}

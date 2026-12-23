@@ -1,0 +1,330 @@
+{
+"r1s2p01": {
+"answer": "no",
+"blocker": "cabinet ledge"
+},
+"r1s2p02": {
+"answer": "unsure",
+"blocker": "basin"
+},
+"r1s2p03": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s2p04": {
+"answer": "no",
+"blocker": "wicker basket"
+},
+"r1s2p05": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s2p06": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s2p07": {
+"answer": "no",
+"blocker": "vanity cabinet"
+},
+"r1s2p08": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s2p09": {
+"answer": "no",
+"blocker": "chair"
+},
+"r1s2p10": {
+"answer": "no",
+"blocker": "basin, bin"
+},
+"r1s2p11": {
+"answer": "no",
+"blocker": "cabinet"
+},
+"r1s2p12": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s2p13": {
+"answer": "no",
+"blocker": "bin"
+},
+"r1s2p14": {
+"answer": "no",
+"blocker": "laundry basket"
+},
+"r1s2p15": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s2p16": {
+"answer": "no",
+"blocker": "washing machine"
+},
+"r1s2p17": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s2p18": {
+"answer": "no",
+"blocker": "basin"
+},
+"r1s2p19": {
+"answer": "unsure",
+"blocker": "door"
+},
+"r1s2p20": {
+"answer": "unsure",
+"blocker": "bin"
+},
+"r2s2p01": {
+"answer": "no",
+"blocker": "laundry basket"
+},
+"r2s2p02": {
+"answer": "no",
+"blocker": "chair"
+},
+"r2s2p03": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s2p04": {
+"answer": "no",
+"blocker": "basket"
+},
+"r2s2p05": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s2p06": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s2p07": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s2p08": {
+"answer": "no",
+"blocker": "cabinet"
+},
+"r2s2p09": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s2p10": {
+"answer": "no",
+"blocker": "bathtub"
+},
+"r2s2p11": {
+"answer": "no",
+"blocker": "door frame"
+},
+"r2s2p12": {
+"answer": "unsure",
+"blocker": "door frame"
+},
+"r2s2p13": {
+"answer": "unsure",
+"blocker": ""
+},
+"r2s2p14": {
+"answer": "no",
+"blocker": "wall"
+},
+"r2s2p15": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s2p16": {
+"answer": "no",
+"blocker": "wall"
+},
+"r2s2p17": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s2p18": {
+"answer": "no",
+"blocker": "cabinet"
+},
+"r2s2p19": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s2p20": {
+"answer": "no",
+"blocker": "vanity cabinet"
+},
+"r2s1p01": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s1p02": {
+"answer": "no",
+"blocker": "basin"
+},
+"r2s1p03": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s1p04": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s1p05": {
+"answer": "no",
+"blocker": "washing machine"
+},
+"r2s1p06": {
+"answer": "no",
+"blocker": "wall"
+},
+"r2s1p07": {
+"answer": "no",
+"blocker": "basket"
+},
+"r2s1p08": {
+"answer": "no",
+"blocker": "roll stand"
+},
+"r2s1p09": {
+"answer": "unsure",
+"blocker": "bin"
+},
+"r2s1p10": {
+"answer": "no",
+"blocker": "radiator"
+},
+"r2s1p11": {
+"answer": "no",
+"blocker": "wall"
+},
+"r2s1p12": {
+"answer": "no",
+"blocker": "boxed ledge"
+},
+"r2s1p13": {
+"answer": "unsure",
+"blocker": "door frame"
+},
+"r2s1p14": {
+"answer": "unsure",
+"blocker": ""
+},
+"r2s1p15": {
+"answer": "unsure",
+"blocker": "bin"
+},
+"r2s1p16": {
+"answer": "unsure",
+"blocker": "basin"
+},
+"r2s1p17": {
+"answer": "unsure",
+"blocker": "basin"
+},
+"r2s1p18": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s1p19": {
+"answer": "no",
+"blocker": "washing machine"
+},
+"r2s1p20": {
+"answer": "fit",
+"blocker": ""
+},
+"r2s1p21": {
+"answer": "no",
+"blocker": "radiator"
+},
+"r1s1p01": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s1p02": {
+"answer": "no",
+"blocker": "bathtub"
+},
+"r1s1p03": {
+"answer": "no",
+"blocker": "wall"
+},
+"r1s1p04": {
+"answer": "no",
+"blocker": "wall"
+},
+"r1s1p05": {
+"answer": "unsure",
+"blocker": "door wall"
+},
+"r1s1p06": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s1p07": {
+"answer": "no",
+"blocker": "bin"
+},
+"r1s1p08": {
+"answer": "unsure",
+"blocker": ""
+},
+"r1s1p09": {
+"answer": "unsure",
+"blocker": "bin"
+},
+"r1s1p10": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s1p11": {
+"answer": "no",
+"blocker": "boxed unit"
+},
+"r1s1p12": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s1p13": {
+"answer": "no",
+"blocker": "door frame"
+},
+"r1s1p14": {
+"answer": "no",
+"blocker": "basin cabinet"
+},
+"r1s1p15": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s1p16": {
+"answer": "no",
+"blocker": "washing machine"
+},
+"r1s1p17": {
+"answer": "fit",
+"blocker": ""
+},
+"r1s1p18": {
+"answer": "no",
+"blocker": "washing machine"
+},
+"r1s1p19": {
+"answer": "no",
+"blocker": "door frame"
+},
+"r1s1p20": {
+"answer": "no",
+"blocker": "roll stand"
+},
+"r1s1p21": {
+"answer": "no",
+"blocker": "bin"
+}
+}

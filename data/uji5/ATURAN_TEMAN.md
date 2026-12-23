@@ -1,0 +1,11 @@
+# Uji orang awam, versi uji 5 (dikunci 23 Des 2026, sebelum ada orang yang mengisi)
+- Menggantikan aturan di uji 4, yang memakai arti longgar dan belum pernah diisi siapa pun.
+- Foto: 41 foto uji 5 yang dinilai AI, ditambah 2 foto berkaca shower. Hitungan utama hanya dari yang 41 (16 cukup, 25 tidak). Yang 2 dilaporkan terpisah.
+- Fotonya sama dengan yang diberikan ke AI. Isi pertanyaannya sama, tetapi dalam bahasa Indonesia dan dengan gambar penjelas. Orang melihat foto satu per satu tanpa kotak hijau, urutannya diacak.
+- Peserta: minimal 10 orang dewasa yang belum pernah melihat kotak hijaunya. Pemilik proyek tidak ikut. Nama tidak dicatat.
+- Jawaban yang tidak dipakai (jumlahnya dilaporkan): selesai di bawah 80 detik, lebih dari separuh "tidak yakin", atau benar di bawah 60% pada foto mudah yang sempit (10 foto) atau yang cukup (7 foto), dihitung terpisah. Foto mudah ditentukan dari ukuran mesin di mudah.json.
+- Pembanding: Opus ulangan 1, yaitu benar 36 dari 41 dan salah cukup 0 dari 25.
+- Putusan:
+  - GUGUR kalau orang yang di tengah (median) benar 36 atau lebih DAN salah cukupnya paling banyak 2 dari 25 (batas yang sama dengan syarat AI).
+  - LANJUT kalau Opus unggul dari rata-rata orang (balik tanda acak per foto, p<0,05) DAN salah cukup Opus tidak lebih banyak dari orang yang di tengah.
+  - Selain itu BELUM JELAS.

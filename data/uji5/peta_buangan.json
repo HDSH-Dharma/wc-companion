@@ -1,0 +1,47 @@
+{
+"p01": {
+"tempat": "t421948",
+"mesin": "jebakan",
+"pemeriksa": 1
+},
+"p02": {
+"tempat": "t467128",
+"mesin": "jebakan",
+"pemeriksa": 1
+},
+"p03": {
+"tempat": "t464805",
+"mesin": "sempit",
+"pemeriksa": 4
+},
+"p04": {
+"tempat": "t472082",
+"mesin": "jebakan",
+"pemeriksa": 1
+},
+"p05": {
+"tempat": "t437830",
+"mesin": "cukup",
+"pemeriksa": 2
+},
+"p06": {
+"tempat": "t421654",
+"mesin": "jebakan",
+"pemeriksa": 1
+},
+"p07": {
+"tempat": "t467253",
+"mesin": "cukup",
+"pemeriksa": 2
+},
+"p08": {
+"tempat": "t434970",
+"mesin": "jebakan",
+"pemeriksa": 1
+},
+"p09": {
+"tempat": "t423306",
+"mesin": "jebakan",
+"pemeriksa": 2
+}
+}
