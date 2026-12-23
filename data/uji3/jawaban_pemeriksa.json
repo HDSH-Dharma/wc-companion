@@ -1,0 +1,410 @@
+{
+"b01": {
+"nilai": 4,
+"catatan": "",
+"tempat": "t421648",
+"cm": 46.8
+},
+"b02": {
+"nilai": 4,
+"catatan": "",
+"tempat": "v434641",
+"cm": 66.8
+},
+"b03": {
+"nilai": 5,
+"catatan": "salah nilai tempat",
+"tempat": "t484445",
+"cm": 40.0
+},
+"b04": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t466160",
+"cm": 44.0
+},
+"b05": {
+"nilai": 5,
+"catatan": "salah trmpat penilaian",
+"tempat": "t381652",
+"cm": 50.0
+},
+"b06": {
+"nilai": 4,
+"catatan": "",
+"tempat": "t471156",
+"cm": 49.6
+},
+"b07": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t470544",
+"cm": 42.9
+},
+"b08": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t434965",
+"cm": 57.6
+},
+"b09": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t482325",
+"cm": 61.8
+},
+"b10": {
+"nilai": 5,
+"catatan": "salah menilai",
+"tempat": "t382835",
+"cm": 55.0
+},
+"b11": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t422134",
+"cm": 58.0
+},
+"b12": {
+"nilai": 4,
+"catatan": "",
+"tempat": "t421628",
+"cm": 45.5
+},
+"b13": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t472345",
+"cm": 44.6
+},
+"b14": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t468099",
+"cm": 50.5
+},
+"b15": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t472317",
+"cm": 51.3
+},
+"b16": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t423305",
+"cm": 55.7
+},
+"b17": {
+"nilai": 5,
+"catatan": "salah menilai",
+"tempat": "v381893",
+"cm": 56.1
+},
+"b18": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t470315",
+"cm": 46.2
+},
+"b19": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t423953",
+"cm": 63.6
+},
+"b20": {
+"nilai": 5,
+"catatan": "salah tempat, kotak e lho di mana",
+"tempat": "t470439",
+"cm": 59.7
+},
+"b21": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t382840",
+"cm": 62.0
+},
+"b22": {
+"nilai": 5,
+"catatan": "ngawur kotak nya",
+"tempat": "t437253",
+"cm": 44.1
+},
+"b23": {
+"nilai": 3,
+"catatan": "",
+"tempat": "v470101",
+"cm": 46.0
+},
+"b24": {
+"nilai": 3,
+"catatan": "",
+"tempat": "t434904",
+"cm": 40.4
+},
+"b25": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t434872",
+"cm": 74.0
+},
+"b26": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t471424",
+"cm": 50.2
+},
+"b27": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t422134",
+"cm": 58.0
+},
+"b28": {
+"nilai": 4,
+"catatan": "",
+"tempat": "t469217",
+"cm": 44.0
+},
+"b29": {
+"nilai": 5,
+"catatan": "bukan kloset",
+"tempat": "t472630",
+"cm": 45.0
+},
+"b30": {
+"nilai": 3,
+"catatan": "",
+"tempat": "t471416",
+"cm": 45.8
+},
+"b31": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t434696",
+"cm": 50.9
+},
+"b32": {
+"nilai": 4,
+"catatan": "",
+"tempat": "t421628",
+"cm": 45.5
+},
+"b33": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t422006",
+"cm": 54.2
+},
+"b34": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t423956",
+"cm": 10.2
+},
+"b35": {
+"nilai": 5,
+"catatan": "susah  nilainya",
+"tempat": "t382441",
+"cm": 84.4
+},
+"b36": {
+"nilai": 5,
+"catatan": "irrelevan, kloset bayi",
+"tempat": "t422849",
+"cm": 119.1
+},
+"b37": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t469609",
+"cm": 38.7
+},
+"b38": {
+"nilai": 4,
+"catatan": "",
+"tempat": "t381816",
+"cm": 35.2
+},
+"b39": {
+"nilai": 5,
+"catatan": "",
+"tempat": "t470315",
+"cm": 46.2
+},
+"b40": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t472345",
+"cm": 44.6
+},
+"b41": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t434869",
+"cm": 91.0
+},
+"b42": {
+"nilai": 5,
+"catatan": "",
+"tempat": "t437253",
+"cm": 44.1
+},
+"b43": {
+"nilai": 2,
+"catatan": "",
+"tempat": "t478025",
+"cm": 12.4
+},
+"b44": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t467296",
+"cm": 23.1
+},
+"b45": {
+"nilai": 5,
+"catatan": "yang di kotak itu bagian rak dan dinding",
+"tempat": "t438019",
+"cm": 30.3
+},
+"b46": {
+"nilai": 5,
+"catatan": "bagian dinding yang di kotak",
+"tempat": "t426131",
+"cm": 11.7
+},
+"b47": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t423964",
+"cm": 8.5
+},
+"b48": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t423310",
+"cm": 133.0
+},
+"b49": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t382303",
+"cm": 28.5
+},
+"b50": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t422211",
+"cm": 12.1
+},
+"b51": {
+"nilai": 5,
+"catatan": "tidak bisa nilai lantai",
+"tempat": "t435326",
+"cm": 23.6
+},
+"b52": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t434696",
+"cm": 50.9
+},
+"b53": {
+"nilai": 5,
+"catatan": "tidak bisa finilai karena area tidak sesuai",
+"tempat": "t437757",
+"cm": 26.3
+},
+"b54": {
+"nilai": 2,
+"catatan": "",
+"tempat": "v435361",
+"cm": 142.5
+},
+"b55": {
+"nilai": 4,
+"catatan": "",
+"tempat": "t472306",
+"cm": 38.4
+},
+"b56": {
+"nilai": 5,
+"catatan": "terlalu penuh dan sempit",
+"tempat": "t466835",
+"cm": 11.1
+},
+"b57": {
+"nilai": 5,
+"catatan": "bukan kloset",
+"tempat": "t421251",
+"cm": 106.5
+},
+"b58": {
+"nilai": 3,
+"catatan": "",
+"tempat": "t482294",
+"cm": 96.9
+},
+"b59": {
+"nilai": 3,
+"catatan": "",
+"tempat": "t434908",
+"cm": 97.8
+},
+"b60": {
+"nilai": 2,
+"catatan": "",
+"tempat": "t481527",
+"cm": 13.1
+},
+"b61": {
+"nilai": 5,
+"catatan": "penilaian fi kotak salah",
+"tempat": "t469601",
+"cm": 101.6
+},
+"b62": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t382438",
+"cm": 106.1
+},
+"b63": {
+"nilai": 1,
+"catatan": "",
+"tempat": "t421948",
+"cm": 15.8
+},
+"b64": {
+"nilai": 4,
+"catatan": "",
+"tempat": "t437984",
+"cm": 34.1
+},
+"b65": {
+"nilai": 5,
+"catatan": "salah tempat penilaian",
+"tempat": "t484248",
+"cm": 10.2
+},
+"b66": {
+"nilai": 3,
+"catatan": "",
+"tempat": "t467326",
+"cm": 9.3
+},
+"b67": {
+"nilai": 5,
+"catatan": "angle aneh",
+"tempat": "t420688",
+"cm": 8.8
+},
+"b68": {
+"nilai": 3,
+"catatan": "",
+"tempat": "t382456",
+"cm": 84.4
+}
+}

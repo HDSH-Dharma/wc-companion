@@ -1,0 +1,8 @@
+__pycache__/
+data/tmp/
+tmp/
+foto/
+data/uji*/foto*/
+*.ply
+*.mov
+.DS_Store

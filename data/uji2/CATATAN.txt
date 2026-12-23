@@ -1,0 +1,4 @@
+Catatan 23 Des: skor2.py dibetulkan setelah jawaban Sonnet masuk, hanya baris tampilan per kelompok (60<=v<=95 pada array). Rumus syarat tidak berubah.
+Catatan 23 Des 05.00 UTC: sesi Opus foto_uji_satu (32 foto) macet setelah membaca semua foto, tanpa jawaban. Dihentikan dan diulang dalam dua sesi: p01-p16 dan p17-p32, pertanyaan sama. Jawaban pertama yang lengkap dipakai.
+Catatan 23 Des (sekitar 05.34 UTC): dua sesi Opus (p01-p16, p17-p32) sempat putus karena limit 5 jam, lalu dilanjutkan di sesi yang sama. Sonnet menjawab p01-p32 dalam satu sesi.
+Catatan 23 Des (sekitar 05.35 UTC, SETELAH hasil dilihat): uji kepekaan kunci_ketat.py. Penghalang dihitung mulai 10 cm dari ujung belakang: salah muat Opus 8/48, Sonnet 4/48. Mulai 5 cm: 13/53 dan 8/53. Pertanyaan ke AI memakai definisi 20 cm.

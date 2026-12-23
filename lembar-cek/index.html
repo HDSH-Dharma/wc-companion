@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Cek ruang di samping kloset</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171c);--ink:light-dark(#14161b,#f1f2f4);--redup:light-dark(#555b66,#a9afba);--garis:light-dark(#d5d8de,#373c46);--tombol:light-dark(#eef0f3,#23262e);--biru:light-dark(#1b49c9,#8aa8ff);--dibiru:light-dark(#fff,#0d1530);--hijau:#00d68f;--merah:#ff2d55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:20px;line-height:1.2;margin:0;font-weight:800}
+h2{font-size:clamp(22px,3.2vw,30px);line-height:1.15;margin:0 0 6px;font-weight:800;text-wrap:balance}
+p{margin:0 0 12px;max-width:62ch}
+button{font:inherit;color:inherit;background:var(--tombol);border:0;border-radius:8px;min-height:44px;padding:8px 14px;cursor:pointer;text-align:start}
+button:focus-visible,input:focus-visible{outline:3px solid var(--biru);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+header{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;padding:14px 20px}
+header span{color:var(--redup)}#simpan{margin-inline-start:auto}
+#maju{height:6px;background:var(--garis)}#maju i{display:block;height:100%;width:0;background:var(--biru)}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr)}
+#panggung{background:#0c0d10;color:#fff;padding:12px}
+#utama{position:relative;display:grid;place-items:center;height:min(64vh,620px)}
+figure{margin:0;position:relative;line-height:0;max-width:100%;max-height:100%}
+figure img{display:block;max-width:100%;max-height:min(64vh,620px)}
+figure svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+#kecil{display:grid;grid-template-columns:minmax(0,1fr);margin-top:10px}
+#kecil button{background:#23262e;color:#fff;padding:6px 8px;text-align:center;line-height:1.25}
+#tanya{padding:20px}
+.kunci{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 14px;color:var(--redup)}
+.kunci b{display:inline-block;width:14px;height:14px;border-radius:3px;margin-inline-end:7px;vertical-align:-2px}
+.aturan{font-size:15px;line-height:1.4}
+#pilih{display:grid;gap:8px}
+#pilih button{display:grid;grid-template-columns:92px 1fr;gap:0 12px;align-items:center;padding:8px 12px 8px 8px}#pilih svg{width:92px;background:#fff;border-radius:5px;display:block}
+#pilih strong{font-weight:600;display:block;line-height:1.3}#pilih small{display:block;color:var(--redup);font-size:14px;line-height:1.35}
+#pilih button[aria-pressed=true]{background:var(--biru);color:var(--dibiru)}#pilih button[aria-pressed=true] small{color:inherit}
+label{display:block;margin:14px 0 4px}input{font:inherit;width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--garis);border-radius:8px;background:var(--bg);color:inherit}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.nav button{text-align:center}
+#daftar{padding:18px 20px 32px}#daftar h2{font-size:18px}
+#kotak{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+#kotak button{padding:0;text-align:center}#kotak button.isi{background:var(--biru);color:var(--dibiru)}#kotak button[aria-current=true]{outline:3px solid var(--ink);outline-offset:1px}
+#selesai{padding:28px 20px}#selesai table{border-collapse:collapse;margin:14px 0}#selesai td{padding:6px 18px 6px 0;border-bottom:1px solid var(--garis)}#selesai td+td{text-align:end;font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}#utama{height:auto;min-height:200px}figure img{max-height:42vh}#pilih button{padding:6px 10px 6px 6px}#pilih small{font-size:13px}.aturan{margin-bottom:10px}h2{font-size:21px}.kunci{margin-bottom:8px}#kecil button{font-size:14px;padding:6px 4px}#tanya{padding:16px}}
+</style></head><body>
+<header><h1>Cek ruang di samping kloset</h1><span id="ke"></span><span id="simpan" role="status">Memuat…</span></header>
+<div id="maju"><i></i></div>
+<main id="kerja">
+ <section id="panggung" aria-label="Gambar">
+  <div id="utama"><figure><img id="gb" alt=""><svg id="gs" preserveAspectRatio="none" aria-hidden="true"></svg></figure></div>
+  <div id="kecil"><button id="tg" aria-pressed="true">Sembunyikan kotak</button></div>
+ </section>
+ <section id="tanya">
+  <h2 id="judul"></h2>
+  <p class="kunci"><span><b style="background:var(--hijau)"></b>area yang dinilai</span><span id="ujung"><b style="background:var(--merah)"></b>ujungnya menurut kunci</span><span id="cm"></span></p>
+  <p class="aturan">Hijau itu tempat orang yang membantu berdiri. Benda di luar area hijau diabaikan.</p>
+  <div id="pilih"></div>
+  <label for="cat">Catatan (boleh kosong)</label><input id="cat" autocomplete="off" maxlength="300">
+  <div class="nav"><button id="mundur">Sebelumnya</button><button id="lanjut">Berikutnya</button></div>
+ </section>
+</main>
+<section id="selesai" hidden>
+ <h2>Selesai, semua butir sudah dinilai</h2>
+ <p>Balik ke chat dan tulis “sudah”.</p>
+ <table><tbody id="ringkas"></tbody></table>
+ <button id="balik">Lihat lagi jawabanku</button>
+</section>
+<section id="daftar">
+ <h2>Semua butir</h2>
+ <p>Ini foto dengan letak hijau dan merah yang sudah dibetulkan sesuai jawabanmu. Jawabanmu untuk butir lain sudah tersimpan. Kalau bingung, pilih “Tidak bisa dinilai”.</p>
+ <div id="kotak"></div>
+ <p style="margin-top:16px;color:var(--redup)">Foto dan model 3D: ARKitScenes (Apple), dipakai untuk penelitian nonkomersial.</p>
+ <p id="salinbagian" hidden style="margin-top:16px">Penyimpanan otomatis tidak tersedia di sini. <button id="salin">Salin hasil</button> lalu tempel ke chat.</p>
+</section>
+<script>{
+const $=i=>document.getElementById(i),NM={1:["Pas, kena benda tetap","dinding, lemari, wastafel, bak mandi, atau pintu"],2:["Pas, tapi barangnya bisa digeser","tempat sampah, sikat, keranjang, atau bangku"],3:["Salah, ada benda di area hijau","keset tidak dihitung"],4:["Salah, di balik merah masih kosong","tidak ada benda di dekat garis merah"],5:["Tidak bisa dinilai","buram, tertutup, atau tidak kelihatan"]},NL={1:["Ya, lantainya kosong","keset tidak dihitung"],2:["Tidak, ada barang yang bisa digeser","tempat sampah, sikat, keranjang, atau bangku"],3:["Tidak, ada benda tetap","dinding, lemari, wastafel, atau bak mandi"],5:["Tidak bisa dinilai","buram, tertutup, atau tidak kelihatan"]};
+let D=[],J={},i=0,garis=true,db=null,siap=false,antre={},jalan={};
+const lokal=(k,x)=>{try{if(x===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(x))}catch(e){return null}};
+const kl='<rect x="4" y="8" width="16" height="30" rx="7" fill="#2f5fe0"/>',hj='<rect x="20" y="14" width="34" height="26" fill="#00d68f"/>',mr='<rect x="52" y="12" width="5" height="30" fill="#ff2d55"/>',benda=x=>`<rect x="${x}" y="8" width="20" height="36" fill="#7b828e"/>`,geser=x=>`<path d="M${x} 22h14l-2 20h-10z" fill="#7b828e"/>`,tanda='<text x="50" y="35" text-anchor="middle" font-size="28" font-weight="800" fill="#7b828e">?</text>',GM={1:hj+mr+benda(57),2:hj+mr+geser(59),3:hj+mr+benda(30),4:hj+mr+benda(76),5:tanda},GL={1:hj,2:hj+geser(30),3:hj+benda(34),5:tanda};
+let jenis="";
+function tombol(l){const s=l?"l":"m";if(s===jenis)return;jenis=s;const N=l?NL:NM,G=l?GL:GM;$("judul").textContent=l?"Area hijaunya kosong?":"Garis merahnya nempel di apa?";$("ujung").hidden=l;$("pilih").innerHTML=Object.keys(N).map((k,n)=>`<button data-k="${k}"><svg viewBox="0 0 100 48" aria-hidden="true">${k<5?kl:""}${G[k]}</svg><span><strong>${n+1}. ${N[k][0]}</strong><small>${N[k][1]}</small></span></button>`).join("")}
+const pak={},ambil=async f=>{const n=Math.ceil(+f.slice(1,3)/8);try{const m=await(pak[n]??=fetch(`gambar${n}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>new Map(a.map(x=>[x.f,x.b]))));return m.get(f)}catch(e){delete pak[n];return""}};
+const isi=()=>D.filter(d=>J[d.id]?.nilai).length;
+function gambar(){
+ const d=D[i];if(!d)return;const n=isi();tombol(d.lega);
+ $("ke").textContent=`${i+1} dari ${D.length}, ${n} sudah dinilai`;$("maju").firstElementChild.style.width=100*n/D.length+"%";
+ $("cm").textContent=d.lega?"Area hijau: 75 cm dari kloset":`Menurut kunci: ${Math.round(d.cm)} cm`;
+ const f=d.foto[0],g=$("gb"),nm=f.f;if(g.dataset.f!==nm){g.dataset.f=nm;$("gs").style.opacity=0;ambil(nm).then(s=>{if(g.dataset.f!==nm)return;if(s)g.src=s;else{g.dataset.f="";$("simpan").textContent="Foto gagal dimuat, buka butirnya lagi"}})}g.alt=`Foto kamar mandi butir ${i+1}`;
+ const P=a=>a.map(p=>p[0]*1000+","+p[1]*1000).join(" ");$("gs").setAttribute("viewBox","0 0 1000 1000");
+ $("gs").innerHTML=garis?(f.h?`<polygon points="${P(f.h)}" fill="#00d68f" fill-opacity=".2"/>`:"")+(f.m?`<polygon points="${P(f.m)}" fill="#ff2d55" fill-opacity=".25"/>`:"")+f.l.map(l=>`<polyline points="${P(l.p)}" fill="none" stroke="#fff" stroke-width="${l.w?13:6}" vector-effect="non-scaling-stroke"/>`).join("")+f.l.map(l=>`<polyline points="${P(l.p)}" fill="none" stroke="${l.w?"#ff2d55":"#00d68f"}" stroke-width="${l.w?9:3}" vector-effect="non-scaling-stroke"/>`).join(""):"";
+ $("tg").textContent=garis?"Sembunyikan kotak":"Tampilkan kotak";$("tg").setAttribute("aria-pressed",garis);
+ const a=J[d.id]||{};for(const t of $("pilih").children)t.setAttribute("aria-pressed",+t.dataset.k===a.nilai);
+ if(document.activeElement!==$("cat"))$("cat").value=a.catatan||"";
+ $("mundur").disabled=i===0;$("lanjut").disabled=i===D.length-1;
+ if($("kotak").children.length!==D.length)$("kotak").innerHTML=D.map((_,k)=>`<button data-i="${k}" aria-label="Butir ${k+1}">${k+1}</button>`).join("");
+ [...$("kotak").children].forEach((t,k)=>{t.className=J[D[k].id]?.nilai?"isi":"";t.setAttribute("aria-current",k===i)});
+ const s=D[i+3];if(s)ambil(s.foto[0].f);
+}
+function ringkas(){$("ringkas").replaceChildren(...[["Cocok dengan kunci",0],["Tidak cocok",1],["Tidak bisa dinilai",2]].map(([n,k])=>{const r=document.createElement("tr");for(const x of[n,D.filter(d=>{const a=J[d.id]?.nilai;return a&&(a===5?2:a===1||a===2&&!d.lega?0:1)===k}).length])r.insertCell().textContent=x;return r}))}
+function layar(akhir){$("selesai").hidden=!akhir;$("kerja").hidden=akhir;if(akhir)ringkas()}
+function ke(k){simpanCatatan();i=Math.max(0,Math.min(D.length-1,k));layar(false);lokal("cek-posisi-5",i);document.activeElement===$("cat")&&$("cat").blur();gambar()}
+async function kirim(id){
+ if(!db||jalan[id])return;jalan[id]=true;
+ while(antre[id]){const x=antre[id];delete antre[id];try{await db.doc("jawaban/"+id).set(x)}catch(e){antre[id]??=x;$("simpan").textContent="Belum tersimpan, dicoba lagi…";setTimeout(()=>{jalan[id]=false;kirim(id)},4000);return}}
+ jalan[id]=false;if(!Object.keys(antre).length)$("simpan").textContent="Tersimpan";
+}
+function catat(id,ubah){J[id]={...J[id],...ubah,waktu:new Date().toISOString()};lokal("cek-jawaban",J);if(!db)return;antre[id]=J[id];$("simpan").textContent="Menyimpan…";kirim(id)}
+function simpanCatatan(){const d=D[i];if(!d||!siap)return;const c=$("cat").value.trim();if(c!==(J[d.id]?.catatan||""))catat(d.id,{catatan:c})}
+function jawab(k){const d=D[i];if(!d||!siap)return;const c=$("cat").value.trim();catat(d.id,{nilai:k,catatan:c});gambar();const kosong=D.findIndex((x,n)=>n>i&&!J[x.id]?.nilai),awal=D.findIndex(x=>!J[x.id]?.nilai);setTimeout(()=>{if(awal<0)layar(true);else{ke(kosong<0?awal:kosong);if(matchMedia("(max-width:820px)").matches)$("panggung").scrollIntoView({block:"start"})}},260)}
+$("pilih").addEventListener("click",e=>{const t=e.target.closest("button");t&&jawab(+t.dataset.k)});
+$("kotak").addEventListener("click",e=>{const t=e.target.closest("button");if(t){ke(+t.dataset.i);scrollTo({top:0})}});
+$("cat").addEventListener("change",simpanCatatan);
+$("mundur").onclick=()=>ke(i-1);$("lanjut").onclick=()=>ke(i+1);$("balik").onclick=()=>ke(0);
+$("tg").onclick=()=>{garis=!garis;gambar()};
+$("gb").onload=()=>{$("gs").style.opacity=1};
+$("salin").onclick=async()=>{const t="CEK "+D.map(d=>d.id+":"+(J[d.id]?.nilai||"-")+(J[d.id]?.catatan?"("+J[d.id].catatan+")":"")).join(" ");try{await navigator.clipboard.writeText(t);$("salin").textContent="Tersalin"}catch(e){$("cat").value=t;$("salin").textContent="Salin dari kotak catatan"}};
+addEventListener("keydown",e=>{if(e.target===$("cat")||e.ctrlKey||e.metaKey||e.altKey)return;if(!$("kerja").hidden){const b=$("pilih").children[+e.key-1];if(b)jawab(+b.dataset.k);else if(e.key==="ArrowRight")ke(i+1);else if(e.key==="ArrowLeft")ke(i-1)}});
+window.claude?.hot?.snapshot?.(()=>({i,c:$("cat").value}));
+const mulai=async h=>{
+ D=await(await fetch("data.json")).json();J=lokal("cek-jawaban")||{};i=h.i??lokal("cek-posisi-5")??0;if(i>=D.length)i=0;gambar();
+ const tanpa=()=>{if(siap)return;siap=true;$("simpan").textContent="Tersimpan di perangkat ini saja";$("salinbagian").hidden=false};
+ const jam=setTimeout(tanpa,12000);
+ try{db=await window.claude?.use?.("db")??null}catch(e){db=null}
+ if(!db){clearTimeout(jam);tanpa();return}
+ db.collection("jawaban").onSnapshot(s=>{
+  if(!siap||!$("salinbagian").hidden){if(s.metadata?.fromCache&&!s.docs.length)return;clearTimeout(jam);siap=true;$("salinbagian").hidden=true;$("simpan").textContent="Tersimpan";
+   const ada=new Set(s.docs.map(x=>x.id));for(const[id,x]of Object.entries(J))if(x.nilai&&!ada.has(id)){antre[id]=x;kirim(id)}
+   s.docs.forEach(x=>{if(!antre[x.id])J[x.id]=x.data()});if(h.i===undefined){const k=D.findIndex(d=>!J[d.id]?.nilai);if(k<0){gambar();layar(true);return}i=k}}
+  else s.docs.forEach(x=>{if(!antre[x.id]&&!jalan[x.id])J[x.id]=x.data()});
+  gambar()},()=>{clearTimeout(jam);tanpa()});
+};
+const awal=d=>mulai(d||{}).catch(()=>{$("simpan").textContent="Gagal memuat, coba buka ulang"});
+window.claude?.hot?.ready?window.claude.hot.ready(awal):awal(window.claude?.hot?.data);
+}</script></body></html>

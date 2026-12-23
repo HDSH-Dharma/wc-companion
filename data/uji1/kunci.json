@@ -1,0 +1,342 @@
+{
+ "A": {
+  "p01": {
+   "tempat": "422382",
+   "jelas": true,
+   "depan": 104.59552378082225,
+   "samping": 31.61585879232709,
+   "butuh_depan": 130,
+   "butuh_samping": 55
+  },
+  "p02": {
+   "tempat": "469782",
+   "jelas": false,
+   "depan": 138.67983898824022,
+   "samping": 21.160757385301757,
+   "butuh_depan": 160,
+   "butuh_samping": 40
+  },
+  "p03": {
+   "tempat": "472483",
+   "jelas": false,
+   "depan": 71.79980471031293,
+   "samping": 26.60598043940141,
+   "butuh_depan": 55,
+   "butuh_samping": 55
+  },
+  "p04": {
+   "tempat": "482324",
+   "jelas": true,
+   "depan": 96.74042207315222,
+   "samping": 68.42860718774348,
+   "butuh_depan": 70,
+   "butuh_samping": 90
+  },
+  "p05": {
+   "tempat": "484540",
+   "jelas": true,
+   "depan": 69.4683558012157,
+   "samping": 107.45009263871654,
+   "butuh_depan": 55,
+   "butuh_samping": 135
+  },
+  "p06": {
+   "tempat": "466802",
+   "jelas": true,
+   "depan": 83.9804656598798,
+   "samping": 31.439268215747664,
+   "butuh_depan": 105,
+   "butuh_samping": 50
+  },
+  "p07": {
+   "tempat": "471190",
+   "jelas": true,
+   "depan": 70.07953652223674,
+   "samping": 84.70328127146335,
+   "butuh_depan": 95,
+   "butuh_samping": 105
+  },
+  "p08": {
+   "tempat": "469013",
+   "jelas": true,
+   "depan": 103.21716025630651,
+   "samping": 25.613576852366847,
+   "butuh_depan": 75,
+   "butuh_samping": 50
+  },
+  "p09": {
+   "tempat": "470806",
+   "jelas": true,
+   "depan": 111.03797830017756,
+   "samping": 213.8950384624341,
+   "butuh_depan": 95,
+   "butuh_samping": 245
+  },
+  "p10": {
+   "tempat": "467176",
+   "jelas": true,
+   "depan": 123.66093189576641,
+   "samping": 14.834361235232915,
+   "butuh_depan": 105,
+   "butuh_samping": 45
+  },
+  "p11": {
+   "tempat": "466192",
+   "jelas": false,
+   "depan": 61.97165382294847,
+   "samping": 28.912362871794183,
+   "butuh_depan": 40,
+   "butuh_samping": 55
+  },
+  "p12": {
+   "tempat": "470537",
+   "jelas": false,
+   "depan": 90.88194698277152,
+   "samping": 17.38655629300594,
+   "butuh_depan": 115,
+   "butuh_samping": 45
+  },
+  "p13": {
+   "tempat": "470352",
+   "jelas": false,
+   "depan": 15.663599798867134,
+   "samping": 13.19007609511161,
+   "butuh_depan": 40,
+   "butuh_samping": 45
+  },
+  "p14": {
+   "tempat": "471428",
+   "jelas": false,
+   "depan": 112.51316701260939,
+   "samping": 98.18977285467014,
+   "butuh_depan": 90,
+   "butuh_samping": 125
+  },
+  "p15": {
+   "tempat": "483951",
+   "jelas": true,
+   "depan": 62.23388326688444,
+   "samping": 20.61944537661655,
+   "butuh_depan": 80,
+   "butuh_samping": 40
+  },
+  "p16": {
+   "tempat": "422813",
+   "jelas": false,
+   "depan": 79.77858427696027,
+   "samping": 72.8874826544523,
+   "butuh_depan": 100,
+   "butuh_samping": 90
+  },
+  "p17": {
+   "tempat": "482296",
+   "jelas": true,
+   "depan": 79.23155549935133,
+   "samping": 10.174773969801382,
+   "butuh_depan": 55,
+   "butuh_samping": 35
+  },
+  "p18": {
+   "tempat": "382858",
+   "jelas": true,
+   "depan": 91.92774645921517,
+   "samping": 47.74063078982852,
+   "butuh_depan": 70,
+   "butuh_samping": 20
+  },
+  "p19": {
+   "tempat": "381644",
+   "jelas": true,
+   "depan": 78.5427951835485,
+   "samping": 37.52307854128627,
+   "butuh_depan": 50,
+   "butuh_samping": 20
+  },
+  "p20": {
+   "tempat": "384651",
+   "jelas": true,
+   "depan": 79.24077922957211,
+   "samping": 39.46778226394979,
+   "butuh_depan": 60,
+   "butuh_samping": 70
+  },
+  "p21": {
+   "tempat": "435368",
+   "jelas": true,
+   "depan": 52.52754620112752,
+   "samping": 16.661620534413125,
+   "butuh_depan": 30,
+   "butuh_samping": 45
+  }
+ },
+ "B": {
+  "p01": {
+   "tempat": "469013",
+   "jelas": true,
+   "depan": 103.21716025630651,
+   "samping": 25.613576852366847,
+   "butuh_depan": 120,
+   "butuh_samping": 50
+  },
+  "p02": {
+   "tempat": "422382",
+   "jelas": true,
+   "depan": 104.59552378082225,
+   "samping": 31.61585879232709,
+   "butuh_depan": 80,
+   "butuh_samping": 5
+  },
+  "p03": {
+   "tempat": "471190",
+   "jelas": true,
+   "depan": 70.07953652223674,
+   "samping": 84.70328127146335,
+   "butuh_depan": 55,
+   "butuh_samping": 60
+  },
+  "p04": {
+   "tempat": "381644",
+   "jelas": true,
+   "depan": 78.5427951835485,
+   "samping": 37.52307854128627,
+   "butuh_depan": 105,
+   "butuh_samping": 65
+  },
+  "p05": {
+   "tempat": "471428",
+   "jelas": false,
+   "depan": 112.51316701260939,
+   "samping": 98.18977285467014,
+   "butuh_depan": 140,
+   "butuh_samping": 75
+  },
+  "p06": {
+   "tempat": "469782",
+   "jelas": false,
+   "depan": 138.67983898824022,
+   "samping": 21.160757385301757,
+   "butuh_depan": 110,
+   "butuh_samping": 40
+  },
+  "p07": {
+   "tempat": "483951",
+   "jelas": true,
+   "depan": 62.23388326688444,
+   "samping": 20.61944537661655,
+   "butuh_depan": 40,
+   "butuh_samping": 40
+  },
+  "p08": {
+   "tempat": "466192",
+   "jelas": false,
+   "depan": 61.97165382294847,
+   "samping": 28.912362871794183,
+   "butuh_depan": 85,
+   "butuh_samping": 55
+  },
+  "p09": {
+   "tempat": "422813",
+   "jelas": false,
+   "depan": 79.77858427696027,
+   "samping": 72.8874826544523,
+   "butuh_depan": 55,
+   "butuh_samping": 50
+  },
+  "p10": {
+   "tempat": "435368",
+   "jelas": true,
+   "depan": 52.52754620112752,
+   "samping": 16.661620534413125,
+   "butuh_depan": 75,
+   "butuh_samping": 45
+  },
+  "p11": {
+   "tempat": "470352",
+   "jelas": false,
+   "depan": 15.663599798867134,
+   "samping": 13.19007609511161,
+   "butuh_depan": 40,
+   "butuh_samping": 45
+  },
+  "p12": {
+   "tempat": "470806",
+   "jelas": true,
+   "depan": 111.03797830017756,
+   "samping": 213.8950384624341,
+   "butuh_depan": 135,
+   "butuh_samping": 195
+  },
+  "p13": {
+   "tempat": "467176",
+   "jelas": true,
+   "depan": 123.66093189576641,
+   "samping": 14.834361235232915,
+   "butuh_depan": 150,
+   "butuh_samping": 45
+  },
+  "p14": {
+   "tempat": "382858",
+   "jelas": true,
+   "depan": 91.92774645921517,
+   "samping": 47.74063078982852,
+   "butuh_depan": 110,
+   "butuh_samping": 70
+  },
+  "p15": {
+   "tempat": "472483",
+   "jelas": false,
+   "depan": 71.79980471031293,
+   "samping": 26.60598043940141,
+   "butuh_depan": 95,
+   "butuh_samping": 55
+  },
+  "p16": {
+   "tempat": "384651",
+   "jelas": true,
+   "depan": 79.24077922957211,
+   "samping": 39.46778226394979,
+   "butuh_depan": 100,
+   "butuh_samping": 15
+  },
+  "p17": {
+   "tempat": "482296",
+   "jelas": true,
+   "depan": 79.23155549935133,
+   "samping": 10.174773969801382,
+   "butuh_depan": 95,
+   "butuh_samping": 35
+  },
+  "p18": {
+   "tempat": "484540",
+   "jelas": true,
+   "depan": 69.4683558012157,
+   "samping": 107.45009263871654,
+   "butuh_depan": 90,
+   "butuh_samping": 80
+  },
+  "p19": {
+   "tempat": "466802",
+   "jelas": true,
+   "depan": 83.9804656598798,
+   "samping": 31.439268215747664,
+   "butuh_depan": 55,
+   "butuh_samping": 10
+  },
+  "p20": {
+   "tempat": "482324",
+   "jelas": true,
+   "depan": 96.74042207315222,
+   "samping": 68.42860718774348,
+   "butuh_depan": 125,
+   "butuh_samping": 45
+  },
+  "p21": {
+   "tempat": "470537",
+   "jelas": false,
+   "depan": 90.88194698277152,
+   "samping": 17.38655629300594,
+   "butuh_depan": 65,
+   "butuh_samping": 45
+  }
+ }
+}

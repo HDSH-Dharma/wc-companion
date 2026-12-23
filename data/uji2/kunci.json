@@ -1,0 +1,242 @@
+{
+ "p01": {
+  "tempat": "469552",
+  "samping": 137.1228752497777,
+  "mode": "jelas"
+ },
+ "p02": {
+  "tempat": "472326",
+  "samping": 17.24961530020266,
+  "mode": "jelas"
+ },
+ "p03": {
+  "tempat": "468649",
+  "samping": 202.87782386099207,
+  "mode": "jelas"
+ },
+ "p04": {
+  "tempat": "481927",
+  "samping": 64.55542913343892,
+  "mode": "jelas"
+ },
+ "p05": {
+  "tempat": "438373",
+  "samping": 23.662949073644494,
+  "mode": "jelas"
+ },
+ "p06": {
+  "tempat": "469419",
+  "samping": 63.155439660336235,
+  "mode": "jelas"
+ },
+ "p07": {
+  "tempat": "471667",
+  "samping": 75.07607893083485,
+  "mode": "jelas"
+ },
+ "p08": {
+  "tempat": "482295",
+  "samping": 8.523069308771374,
+  "mode": "jelas"
+ },
+ "p09": {
+  "tempat": "471413",
+  "samping": 73.82330331135863,
+  "mode": "jelas"
+ },
+ "p10": {
+  "tempat": "466739",
+  "samping": 26.10484837174466,
+  "mode": "jelas"
+ },
+ "p11": {
+  "tempat": "464751",
+  "samping": 158.1280161822688,
+  "mode": "jelas"
+ },
+ "p12": {
+  "tempat": "469615",
+  "samping": 165.62172971682213,
+  "mode": "jelas"
+ },
+ "p13": {
+  "tempat": "434878",
+  "samping": 78.78147215429657,
+  "mode": "jelas"
+ },
+ "p14": {
+  "tempat": "482115",
+  "samping": 24.69431122707178,
+  "mode": "jelas"
+ },
+ "p15": {
+  "tempat": "482224",
+  "samping": 8.761375299188067,
+  "mode": "jelas"
+ },
+ "p16": {
+  "tempat": "455338",
+  "samping": 20.964917426129848,
+  "mode": "jelas"
+ },
+ "p17": {
+  "tempat": "423792",
+  "samping": 83.9250859186369,
+  "mode": "jelas"
+ },
+ "p18": {
+  "tempat": "483588",
+  "samping": 82.1111008532755,
+  "mode": "jelas"
+ },
+ "p19": {
+  "tempat": "434901",
+  "samping": 20.7524228142601,
+  "mode": "jelas"
+ },
+ "p20": {
+  "tempat": "435736",
+  "samping": 73.14506043791296,
+  "mode": "jelas"
+ },
+ "p21": {
+  "tempat": "468096",
+  "samping": 24.265380210168242,
+  "mode": "jelas"
+ },
+ "p22": {
+  "tempat": "482862",
+  "samping": 21.160845353749323,
+  "mode": "jelas"
+ },
+ "p23": {
+  "tempat": "438418",
+  "samping": 121.89380539236114,
+  "mode": "jelas"
+ },
+ "p24": {
+  "tempat": "483987",
+  "samping": 13.411631748610608,
+  "mode": "jelas"
+ },
+ "p25": {
+  "tempat": "466112",
+  "samping": 66.55357664150817,
+  "mode": "jelas"
+ },
+ "p26": {
+  "tempat": "471377",
+  "samping": 80.69127667031202,
+  "mode": "jelas"
+ },
+ "p27": {
+  "tempat": "466358",
+  "samping": 17.54756772824625,
+  "mode": "jelas"
+ },
+ "p28": {
+  "tempat": "426145",
+  "samping": 185.67666346958939,
+  "mode": "jelas"
+ },
+ "p29": {
+  "tempat": "468779",
+  "samping": 171.971158638289,
+  "mode": "jelas"
+ },
+ "p30": {
+  "tempat": "380030",
+  "samping": 73.42889830153435,
+  "mode": "jelas"
+ },
+ "p31": {
+  "tempat": "469824",
+  "samping": 16.0319988135371,
+  "mode": "jelas"
+ },
+ "p32": {
+  "tempat": "471412",
+  "samping": 189.09585715661308,
+  "mode": "jelas"
+ },
+ "q01": {
+  "tempat": "438418",
+  "samping": 121.89380539236114,
+  "mode": "tutup"
+ },
+ "q02": {
+  "tempat": "435736",
+  "samping": 73.14506043791296,
+  "mode": "tutup"
+ },
+ "q03": {
+  "tempat": "471377",
+  "samping": 80.69127667031202,
+  "mode": "tutup"
+ },
+ "q04": {
+  "tempat": "469419",
+  "samping": 63.155439660336235,
+  "mode": "tutup"
+ },
+ "q05": {
+  "tempat": "434878",
+  "samping": 78.78147215429657,
+  "mode": "tutup"
+ },
+ "q06": {
+  "tempat": "464751",
+  "samping": 158.1280161822688,
+  "mode": "tutup"
+ },
+ "q07": {
+  "tempat": "471413",
+  "samping": 73.82330331135863,
+  "mode": "tutup"
+ },
+ "q08": {
+  "tempat": "469615",
+  "samping": 165.62172971682213,
+  "mode": "tutup"
+ },
+ "q09": {
+  "tempat": "468779",
+  "samping": 171.971158638289,
+  "mode": "tutup"
+ },
+ "q10": {
+  "tempat": "466112",
+  "samping": 66.55357664150817,
+  "mode": "tutup"
+ },
+ "q11": {
+  "tempat": "468649",
+  "samping": 202.87782386099207,
+  "mode": "tutup"
+ },
+ "q12": {
+  "tempat": "471667",
+  "samping": 75.07607893083485,
+  "mode": "tutup"
+ },
+ "q13": {
+  "tempat": "469552",
+  "samping": 137.1228752497777,
+  "mode": "tutup"
+ },
+ "q14": {
+  "tempat": "483588",
+  "samping": 82.1111008532755,
+  "mode": "tutup"
+ },
+ "q15": {
+  "tempat": "423792",
+  "samping": 83.9250859186369,
+  "mode": "tutup"
+ },
+ "q16": {
+  "tempat": "380030",
+  "samping": 73.42889830153435,
+  "mode": "tutup"
+ }
+}

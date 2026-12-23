@@ -1,0 +1,383 @@
+{
+"t381652": {
+"cm": 50.6,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t382835": {
+"cm": 56.2,
+"lega": false,
+"terlihat": 1.0,
+"status": "keluar: ukuran tetap, dinilai lebih lega",
+"sebelumnya": 4
+},
+"t382840": {
+"cm": 61.9,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t422006": {
+"cm": 54.9,
+"lega": false,
+"terlihat": 0.38,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t422134": {
+"cm": 58.0,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t423305": {
+"cm": 56.7,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t423953": {
+"cm": 254.3,
+"lega": true,
+"terlihat": 0.88,
+"status": "keluar: kloset atau area tidak cukup terlihat",
+"sebelumnya": 1,
+"foto": "t423953_5.jpg"
+},
+"t434696": {
+"cm": 50.8,
+"lega": false,
+"terlihat": 0.77,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t434872": {
+"cm": 72.6,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t434965": {
+"cm": 56.8,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t437253": {
+"cm": 59.6,
+"lega": false,
+"terlihat": 1.0,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t437253_5.jpg"
+},
+"t466160": {
+"cm": 113.7,
+"lega": true,
+"terlihat": 0.38,
+"status": "tanya",
+"sebelumnya": 1,
+"foto": "t466160_5.jpg"
+},
+"t468099": {
+"cm": 50.3,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t469609": {
+"cm": 38.6,
+"lega": false,
+"terlihat": 0.77,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t470315": {
+"cm": 46.0,
+"lega": false,
+"terlihat": 0.92,
+"status": "keluar: jawaban ulangan berbeda",
+"sebelumnya": null
+},
+"t470544": {
+"cm": 42.8,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t471416": {
+"cm": 316.7,
+"lega": true,
+"terlihat": 1.0,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t471416_5.jpg"
+},
+"t471424": {
+"cm": 50.1,
+"lega": false,
+"terlihat": 0.62,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t472306": {
+"cm": 122.5,
+"lega": true,
+"terlihat": 0.77,
+"status": "tanya",
+"sebelumnya": 1,
+"foto": "t472306_5.jpg"
+},
+"t472317": {
+"cm": 133.5,
+"lega": true,
+"terlihat": 0.33,
+"status": "keluar: kloset atau area tidak cukup terlihat",
+"sebelumnya": 1,
+"foto": "t472317_5.jpg"
+},
+"t472345": {
+"cm": 45.5,
+"lega": false,
+"terlihat": 0.69,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t482325": {
+"cm": 61.8,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t484445": {
+"cm": 41.5,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t382303": {
+"cm": 32.2,
+"lega": false,
+"terlihat": 0.54,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t437757": {
+"cm": 120.5,
+"lega": true,
+"terlihat": 0.65,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t437757_5.jpg"
+},
+"t422211": {
+"cm": 20.2,
+"lega": false,
+"terlihat": 0.85,
+"status": "tanya",
+"sebelumnya": 1,
+"foto": "t422211_5.jpg"
+},
+"t478025": {
+"cm": 39.9,
+"lega": false,
+"terlihat": 0.0,
+"status": "keluar: kloset atau area tidak cukup terlihat",
+"sebelumnya": 2,
+"foto": "t478025_5.jpg"
+},
+"t435326": {
+"cm": 31.3,
+"lega": false,
+"terlihat": 1.0,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t435326_5.jpg"
+},
+"t481527": {
+"cm": 30.0,
+"lega": false,
+"terlihat": 0.31,
+"status": "tanya",
+"sebelumnya": 2,
+"foto": "t481527_5.jpg"
+},
+"t484248": {
+"cm": 10.0,
+"lega": false,
+"terlihat": 1.0,
+"status": "keluar: ukuran tetap, dinilai lebih lega",
+"sebelumnya": 4
+},
+"t421948": {
+"cm": 62.6,
+"lega": false,
+"terlihat": 0.15,
+"status": "keluar: kloset atau area tidak cukup terlihat",
+"sebelumnya": 1,
+"foto": "t421948_5.jpg"
+},
+"t467296": {
+"cm": 27.6,
+"lega": false,
+"terlihat": 0.38,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t423956": {
+"cm": 42.6,
+"lega": false,
+"terlihat": 0.0,
+"status": "tanya",
+"sebelumnya": 1,
+"foto": "t423956_5.jpg"
+},
+"t420688": {
+"cm": 87.0,
+"lega": true,
+"terlihat": 0.5,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t420688_5.jpg"
+},
+"t438019": {
+"cm": 126.7,
+"lega": true,
+"terlihat": 0.62,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t438019_5.jpg"
+},
+"t423964": {
+"cm": 17.1,
+"lega": false,
+"terlihat": 1.0,
+"status": "tanya",
+"sebelumnya": 1,
+"foto": "t423964_5.jpg"
+},
+"t423310": {
+"cm": 132.8,
+"lega": true,
+"terlihat": 0.56,
+"status": "keluar: kaca di samping kloset (sudah dicatat di uji 2)",
+"sebelumnya": 1
+},
+"v435361": {
+"cm": 173.3,
+"lega": true,
+"terlihat": 0.85,
+"status": "tanya",
+"sebelumnya": 2,
+"foto": "v435361_5.jpg"
+},
+"t381816": {
+"cm": 35.3,
+"lega": false,
+"terlihat": 1.0,
+"status": "keluar: ukuran tetap, dinilai lebih lega",
+"sebelumnya": 4
+},
+"t421628": {
+"cm": 112.4,
+"lega": true,
+"terlihat": 0.62,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t421628_5.jpg"
+},
+"t421648": {
+"cm": 46.6,
+"lega": false,
+"terlihat": 1.0,
+"status": "keluar: ukuran tetap, dinilai lebih lega",
+"sebelumnya": 4
+},
+"t437984": {
+"cm": 98.0,
+"lega": true,
+"terlihat": 0.42,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t437984_5.jpg"
+},
+"t470439": {
+"cm": 128.2,
+"lega": true,
+"terlihat": 0.92,
+"status": "keluar: dibahas dengan pemeriksa",
+"sebelumnya": null
+},
+"t471156": {
+"cm": 165.7,
+"lega": true,
+"terlihat": 0.5,
+"status": "keluar: kloset atau area tidak cukup terlihat",
+"sebelumnya": 4,
+"foto": "t471156_5.jpg"
+},
+"v381893": {
+"cm": 60.6,
+"lega": false,
+"terlihat": 0.38,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 2
+},
+"v470101": {
+"cm": 104.0,
+"lega": true,
+"terlihat": 0.33,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "v470101_5.jpg"
+},
+"t467326": {
+"cm": 10.6,
+"lega": false,
+"terlihat": 1.0,
+"status": "pas, tidak ditanya lagi",
+"sebelumnya": 1
+},
+"t482294": {
+"cm": 176.7,
+"lega": true,
+"terlihat": 0.56,
+"status": "tanya",
+"sebelumnya": null,
+"foto": "t482294_5.jpg"
+},
+"t469217": {
+"cm": 135.9,
+"lega": true,
+"terlihat": 0.58,
+"status": "tanya",
+"sebelumnya": 4,
+"foto": "t469217_5.jpg"
+},
+"t469601": {
+"cm": 229.6,
+"lega": true,
+"terlihat": 1.0,
+"status": "tanya",
+"sebelumnya": 5,
+"foto": "t469601_5.jpg"
+},
+"t422849": {
+"cm": 128.9,
+"lega": true,
+"terlihat": 1.0,
+"status": "keluar: kloset bayi",
+"sebelumnya": 5
+}
+}

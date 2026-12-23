@@ -1,0 +1,352 @@
+{
+"r1s1p01": {
+"side_cm": 120,
+"n55": "fit",
+"n75": "fit"
+},
+"r1s1p02": {
+"side_cm": 40,
+"n55": "no",
+"n75": "no"
+},
+"r1s1p03": {
+"side_cm": 33,
+"n55": "no",
+"n75": "no"
+},
+"r1s1p04": {
+"side_cm": 102,
+"n55": "fit",
+"n75": "fit"
+},
+"r1s1p05": {
+"side_cm": 115,
+"n55": "fit",
+"n75": "fit"
+},
+"r1s1p06": {
+"side_cm": 62,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r1s1p07": {
+"side_cm": 47,
+"n55": "no",
+"n75": "no"
+},
+"r1s1p08": {
+"side_cm": 130,
+"n55": "fit",
+"n75": "fit"
+},
+"r1s1p09": {
+"side_cm": 150,
+"n55": "fit",
+"n75": "fit"
+},
+"r1s1p10": {
+"side_cm": 115,
+"n55": "fit",
+"n75": "fit"
+},
+"r1s1p11": {
+"side_cm": 51,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s1p12": {
+"side_cm": 57,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s1p13": {
+"side_cm": 26,
+"n55": "no",
+"n75": "no"
+},
+"r1s1p14": {
+"side_cm": 56,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s1p15": {
+"side_cm": 55,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r1s1p16": {
+"side_cm": 53,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s1p17": {
+"side_cm": 28,
+"n55": "no",
+"n75": "no"
+},
+"r1s1p18": {
+"side_cm": 59,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s2p01": {
+"side_cm": 67,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s2p02": {
+"side_cm": 70,
+"n55": "fit",
+"n75": "unsure"
+},
+"r1s2p03": {
+"side_cm": 42,
+"n55": "no",
+"n75": "no"
+},
+"r1s2p04": {
+"side_cm": 69,
+"n55": "fit",
+"n75": "unsure"
+},
+"r1s2p05": {
+"side_cm": 50,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s2p06": {
+"side_cm": 57,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s2p07": {
+"side_cm": 56,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s2p08": {
+"side_cm": 85,
+"n55": "fit",
+"n75": "unsure"
+},
+"r1s2p09": {
+"side_cm": 95,
+"n55": "fit",
+"n75": "unsure"
+},
+"r1s2p10": {
+"side_cm": 67,
+"n55": "fit",
+"n75": "no"
+},
+"r1s2p11": {
+"side_cm": 105,
+"n55": "fit",
+"n75": "fit"
+},
+"r1s2p12": {
+"side_cm": 110,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r1s2p13": {
+"side_cm": 52,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r1s2p14": {
+"side_cm": 120,
+"n55": "fit",
+"n75": "fit"
+},
+"r1s2p15": {
+"side_cm": 53,
+"n55": "unsure",
+"n75": "no"
+},
+"r1s2p16": {
+"side_cm": 72,
+"n55": "fit",
+"n75": "unsure"
+},
+"r1s2p17": {
+"side_cm": 66,
+"n55": "fit",
+"n75": "no"
+},
+"r2s2p01": {
+"side_cm": 33,
+"n55": "no",
+"n75": "no"
+},
+"r2s2p02": {
+"side_cm": 25,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r2s2p03": {
+"side_cm": 40,
+"n55": "no",
+"n75": "no"
+},
+"r2s2p04": {
+"side_cm": 60,
+"n55": "unsure",
+"n75": "no"
+},
+"r2s2p05": {
+"side_cm": 42,
+"n55": "no",
+"n75": "no"
+},
+"r2s2p06": {
+"side_cm": 49,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r2s2p07": {
+"side_cm": 36,
+"n55": "no",
+"n75": "no"
+},
+"r2s2p08": {
+"side_cm": 80,
+"n55": "fit",
+"n75": "unsure"
+},
+"r2s2p09": {
+"side_cm": 133,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s2p10": {
+"side_cm": 62,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r2s2p11": {
+"side_cm": 75,
+"n55": "fit",
+"n75": "unsure"
+},
+"r2s2p12": {
+"side_cm": 120,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s2p13": {
+"side_cm": 47,
+"n55": "no",
+"n75": "no"
+},
+"r2s2p14": {
+"side_cm": 55,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r2s2p15": {
+"side_cm": 150,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s2p16": {
+"side_cm": 72,
+"n55": "fit",
+"n75": "unsure"
+},
+"r2s2p17": {
+"side_cm": 64,
+"n55": "fit",
+"n75": "no"
+},
+"r2s1p01": {
+"side_cm": 54,
+"n55": "unsure",
+"n75": "no"
+},
+"r2s1p02": {
+"side_cm": 118,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s1p03": {
+"side_cm": 75,
+"n55": "fit",
+"n75": "unsure"
+},
+"r2s1p04": {
+"side_cm": 52,
+"n55": "unsure",
+"n75": "no"
+},
+"r2s1p05": {
+"side_cm": 42,
+"n55": "no",
+"n75": "no"
+},
+"r2s1p06": {
+"side_cm": 46,
+"n55": "no",
+"n75": "no"
+},
+"r2s1p07": {
+"side_cm": 115,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s1p08": {
+"side_cm": 98,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s1p09": {
+"side_cm": 120,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s1p10": {
+"side_cm": 130,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s1p11": {
+"side_cm": 46,
+"n55": "no",
+"n75": "no"
+},
+"r2s1p12": {
+"side_cm": 130,
+"n55": "fit",
+"n75": "fit"
+},
+"r2s1p13": {
+"side_cm": 65,
+"n55": "fit",
+"n75": "no"
+},
+"r2s1p14": {
+"side_cm": 47,
+"n55": "no",
+"n75": "no"
+},
+"r2s1p15": {
+"side_cm": 28,
+"n55": "no",
+"n75": "no"
+},
+"r2s1p16": {
+"side_cm": 60,
+"n55": "fit",
+"n75": "no"
+},
+"r2s1p17": {
+"side_cm": 48,
+"n55": "unsure",
+"n75": "unsure"
+},
+"r2s1p18": {
+"side_cm": 115,
+"n55": "fit",
+"n75": "fit"
+}
+}
