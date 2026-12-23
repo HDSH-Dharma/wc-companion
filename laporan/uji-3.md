@@ -8,10 +8,10 @@ Pemilik proyek menilai garis ukur di foto dalam tiga putaran, tanpa melihat jawa
 - Ukuran berhenti di lemari yang hanya menyentuh satu pojok, padahal di depannya lapang. Karena itu definisinya diganti menjadi tempat berdiri sepanjang 50 cm.
 Setelah diperbaiki, 17 dari 19 foto dinilai cocok, 2 tidak bisa dinilai, dan tidak ada yang salah. Dari 6 foto yang sengaja muncul dua kali di putaran pertama, 5 dijawab sama.
 ## Sampel
-- 35 kamar mandi: 16 di bawah 55 cm, 7 antara 55 dan 75 cm, 12 di atas 75 cm.
+- 35 foto dari 34 kamar mandi: 16 di bawah 55 cm, 7 antara 55 dan 75 cm, 12 di atas 75 cm.
 - Untuk dua batas, itu 39 kasus "tidak cukup" dan 31 kasus "cukup". Tiga belas di antaranya berjarak 10 cm atau kurang dari batas.
 ## Hasil Opus: lolos semua syarat
-- Galat rata-rata 9 cm, nilai tengahnya 4 cm. Menebak nilai tengah sampel meleset 24 cm (p < 0,001).
+- Galat rata-rata 9 cm, nilai tengahnya 4 cm, dengan ukuran dibatasi 100 cm. Menebak nilai tengah sampel meleset 24 cm (p < 0,001).
 - Salah bilang "cukup" 1 dari 39 (batas 10%).
 - Kalau yakin, benar 44 dari 47. Ragu 23 dari 70.
 - Mengenali 22 dari 31 yang memang cukup.
