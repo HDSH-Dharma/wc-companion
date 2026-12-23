@@ -2,7 +2,7 @@
 
 Mengukur seberapa sering AI salah bilang "cukup" ketika menilai dari satu foto apakah lantai di samping kloset cukup lega untuk orang yang membantu.
 
-Status: siap dengan perbaikan. Audit ulang tidak menemukan temuan FATAL, dan 11 temuan SERIUS-nya sudah dijawab di teks ini. Naskah pendaftarannya lalu diaudit sendiri dan ditemukan 2 FATAL. Keduanya sudah diperbaiki, dan auditornya sudah mengecek perbaikannya. Lima temuan dari pengecekan itu juga sudah diperbaiki (`audit-naskah-osf.md`). Diperbarui 23 Desember 2026.
+Status: siap dengan perbaikan. Audit ulang tidak menemukan temuan FATAL, dan 11 temuan SERIUS-nya sudah dijawab di teks ini. Aturan penelitian utamanya lalu diaudit sendiri dan ditemukan 2 FATAL. Keduanya sudah diperbaiki, dan auditornya sudah mengecek perbaikannya. Lima temuan dari pengecekan itu juga sudah diperbaiki (`audit-naskah-osf.md`). Diperbarui 23 Desember 2026.
 
 ## Masalahnya
 
@@ -71,8 +71,8 @@ Di salah satu sisi kloset, lantai selebar 60 cm kosong seluruhnya, dari 40 cm di
 
 - Model utama Opus. Sonnet dan GPT (OpenAI) sebagai pembanding. GPT dipilih karena keluarganya juga dipakai di [6], [7], dan [8]. Satu foto per percakapan, diulang tiga kali, dan ulangan pertama yang utama. Versi model, tanggal, dan pengaturannya dicatat.
 - Pembanding sederhana: selalu menjawab "tidak". Ini gagal di syarat kedua.
-- Pembanding tanpa AI bahasa, sebagai tambahan di luar pendaftaran OSF: ukuran dari satu foto dengan Depth Anything V2 versi dalam ruangan. Daftar data latihnya tidak memuat ARKitScenes [12]. Langkah dari peta kedalaman ke jawaban ditulis dan dicoba di foto uji 5 dulu.
-- Aturan, daftar kamar mandi, dan skripnya didaftarkan di OSF sebelum foto dipilih.
+- Pembanding tanpa AI bahasa, sebagai tambahan di luar aturan yang dikunci: ukuran dari satu foto dengan Depth Anything V2 versi dalam ruangan. Daftar data latihnya tidak memuat ARKitScenes [12]. Langkah dari peta kedalaman ke jawaban ditulis dan dicoba di foto uji 5 dulu.
+- Aturan, daftar kamar mandi, dan skripnya dikunci di GitHub sebelum foto dipilih, di folder `penelitian-utama`. Aturan itu tidak didaftarkan di OSF, jadi bukti tanggalnya lebih lemah.
 
 ## Hasil uji awal (uji 5)
 

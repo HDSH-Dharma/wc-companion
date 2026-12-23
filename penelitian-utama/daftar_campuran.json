@@ -1,0 +1,940 @@
+[
+{
+"kamar_mandi": "t380030",
+"rekaman": {
+"41007589": -1,
+"41007590": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t381652",
+"rekaman": {
+"41048251": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t382149",
+"rekaman": {
+"41097991": 1,
+"41097992": 1,
+"41097994": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t382438",
+"rekaman": {
+"41125478": 1,
+"41125483": 1,
+"41125501": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": true
+},
+{
+"kamar_mandi": "t382448",
+"rekaman": {
+"41125380": -1,
+"41125385": -1,
+"41125388": -1
+},
+"keadaan_mesin": "cukup",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t382456",
+"rekaman": {
+"41125120": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": true
+},
+{
+"kamar_mandi": "t382622",
+"rekaman": {
+"41159862": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t382630",
+"rekaman": {
+"41126452": 1,
+"41126453": 1,
+"41126458": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t382645",
+"rekaman": {
+"41126645": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t382840",
+"rekaman": {
+"41126727": -1,
+"41126728": -1,
+"41126729": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t385661",
+"rekaman": {
+"41249059": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t420688",
+"rekaman": {
+"42445174": -1,
+"42445180": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t421251",
+"rekaman": {
+"42444834": 1,
+"42444837": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t421264",
+"rekaman": {
+"42444883": -1,
+"42444885": -1,
+"42444887": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t421391",
+"rekaman": {
+"42445428": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t422563",
+"rekaman": {
+"42446131": 1,
+"42446140": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t422841",
+"rekaman": {
+"42897666": -1,
+"42897668": 1,
+"42897671": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t422849",
+"rekaman": {
+"42897643": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t423070",
+"rekaman": {
+"42447202": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t423310",
+"rekaman": {
+"42897875": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": true
+},
+{
+"kamar_mandi": "t423312",
+"rekaman": {
+"42897732": -1,
+"42897736": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t423319",
+"rekaman": {
+"42897984": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t423320",
+"rekaman": {
+"42897857": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t423953",
+"rekaman": {
+"42898345": 1,
+"42898349": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t426144",
+"rekaman": {
+"42898686": -1,
+"42898687": -1,
+"42898689": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t426145",
+"rekaman": {
+"42898684": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t426150",
+"rekaman": {
+"42898750": 1,
+"42898751": 1,
+"42898752": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t426151",
+"rekaman": {
+"42898668": -1,
+"42898671": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t434624",
+"rekaman": {
+"42899060": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t434869",
+"rekaman": {
+"42899439": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t434872",
+"rekaman": {
+"42899432": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t434892",
+"rekaman": {
+"42899175": -1,
+"42899177": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t434904",
+"rekaman": {
+"42899362": 1,
+"42899364": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": true
+},
+{
+"kamar_mandi": "t434952",
+"rekaman": {
+"42899140": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t434975",
+"rekaman": {
+"42899067": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t435364",
+"rekaman": {
+"42899525": -1,
+"42899535": -1
+},
+"keadaan_mesin": "cukup",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t435367",
+"rekaman": {
+"42899515": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t435369",
+"rekaman": {
+"42899767": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t435673",
+"rekaman": {
+"42899922": -1,
+"42899924": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t435930",
+"rekaman": {
+"42899905": -1,
+"42899909": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t437157",
+"rekaman": {
+"43649686": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t437423",
+"rekaman": {
+"43828265": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t437424",
+"rekaman": {
+"43828323": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t437833",
+"rekaman": {
+"43895946": -1,
+"43895947": -1,
+"43895949": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": true
+},
+{
+"kamar_mandi": "t438019",
+"rekaman": {
+"43896160": -1,
+"43896161": 1,
+"43896162": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t464754",
+"rekaman": {
+"44796280": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t466113",
+"rekaman": {
+"44796463": 1,
+"44796464": 1,
+"44796466": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t466160",
+"rekaman": {
+"44796584": 1,
+"44796590": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t466850",
+"rekaman": {
+"47331575": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t467135",
+"rekaman": {
+"47333472": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t467173",
+"rekaman": {
+"47333360": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t468140",
+"rekaman": {
+"47334514": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t468779",
+"rekaman": {
+"45662995": 1,
+"45662996": 1,
+"45662998": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t469217",
+"rekaman": {
+"47332937": 1,
+"47332939": 1,
+"47332940": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t469419",
+"rekaman": {
+"45663313": -1,
+"45663317": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t469421",
+"rekaman": {
+"45663386": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t469596",
+"rekaman": {
+"47430877": 1,
+"47430882": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t469601",
+"rekaman": {
+"47115166": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t469615",
+"rekaman": {
+"47430839": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t469627",
+"rekaman": {
+"47115174": 1,
+"47115177": 1,
+"47115180": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t469744",
+"rekaman": {
+"47430900": -1,
+"47430904": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t470115",
+"rekaman": {
+"47334185": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t470314",
+"rekaman": {
+"47429690": 1,
+"47429692": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t470439",
+"rekaman": {
+"47115422": 1,
+"47115424": 1,
+"47115427": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t470891",
+"rekaman": {
+"47331928": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t471367",
+"rekaman": {
+"47429890": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t471395",
+"rekaman": {
+"47429957": 1,
+"47429959": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t471416",
+"rekaman": {
+"47429764": -1,
+"47429765": -1,
+"47429766": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t471666",
+"rekaman": {
+"47430554": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t471667",
+"rekaman": {
+"47430543": -1,
+"47430544": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472026",
+"rekaman": {
+"47895263": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472307",
+"rekaman": {
+"47430696": 1,
+"47430699": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472317",
+"rekaman": {
+"47332452": -1,
+"47332453": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472346",
+"rekaman": {
+"47430654": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472575",
+"rekaman": {
+"47204850": 1,
+"47204856": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472580",
+"rekaman": {
+"47332636": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472621",
+"rekaman": {
+"47332599": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472630",
+"rekaman": {
+"47430724": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t472640",
+"rekaman": {
+"47332556": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t482224",
+"rekaman": {
+"47670053": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t482294",
+"rekaman": {
+"47670134": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t482325",
+"rekaman": {
+"47895576": -1,
+"47895577": -1,
+"47895579": -1
+},
+"keadaan_mesin": "cukup",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t482331",
+"rekaman": {
+"47895571": 1,
+"47895572": -1,
+"47895574": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t483605",
+"rekaman": {
+"48018702": -1,
+"48018704": -1,
+"48018705": -1,
+"48018706": -1,
+"48018708": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "t484563",
+"rekaman": {
+"48458703": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v382319",
+"rekaman": {
+"41125760": 1,
+"41125763": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v422014",
+"rekaman": {
+"42446163": 1,
+"42446167": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v422813",
+"rekaman": {
+"42897545": -1,
+"42897549": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v434641",
+"rekaman": {
+"42898818": -1,
+"42898822": -1,
+"42898826": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v435733",
+"rekaman": {
+"42899734": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v466801",
+"rekaman": {
+"45261185": 1,
+"45261193": 1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v470806",
+"rekaman": {
+"47332004": 1,
+"47332005": 1
+},
+"keadaan_mesin": "cukup",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v471428",
+"rekaman": {
+"47429913": 1,
+"47429914": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v482299",
+"rekaman": {
+"47895776": -1
+},
+"keadaan_mesin": "rekaman kurang",
+"pernah_dinilai_ai": false,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v482324",
+"rekaman": {
+"47895739": -1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+},
+{
+"kamar_mandi": "v484540",
+"rekaman": {
+"48458654": 1,
+"48458656": 1,
+"48458657": 1
+},
+"keadaan_mesin": "ragu",
+"pernah_dinilai_ai": true,
+"sudah_diketahui_berkaca": false
+}
+]

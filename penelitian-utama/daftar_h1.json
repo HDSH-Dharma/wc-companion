@@ -1,0 +1,2327 @@
+[
+{
+"kamar_mandi": "t379877",
+"rekaman": {
+"40958754": -1,
+"40958756": -1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t381449",
+"rekaman": {
+"41048097": 1,
+"41048103": -1
+},
+"jarak_cm": 25,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t381615",
+"rekaman": {
+"41069072": 1,
+"41069074": -1,
+"41069076": 1
+},
+"jarak_cm": 23,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t381740",
+"rekaman": {
+"41069098": -1,
+"41069099": -1,
+"41069100": -1
+},
+"jarak_cm": 29,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t381766",
+"rekaman": {
+"41159403": 1,
+"41159410": 1,
+"41159412": 1
+},
+"jarak_cm": 26,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t381813",
+"rekaman": {
+"41069157": -1,
+"41069161": -1,
+"41069162": -1
+},
+"jarak_cm": 39,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t381816",
+"rekaman": {
+"41069142": -1,
+"41069144": -1,
+"41069146": 1
+},
+"jarak_cm": 14,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t381876",
+"rekaman": {
+"41098090": 1,
+"41098093": 1,
+"41098100": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t381878",
+"rekaman": {
+"41098061": 1,
+"41098062": 1,
+"41098066": 1
+},
+"jarak_cm": 14,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t382107",
+"rekaman": {
+"41125294": -1,
+"41125303": 1,
+"41125316": -1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t382113",
+"rekaman": {
+"41098190": 1,
+"41098191": 1,
+"41124913": 1
+},
+"jarak_cm": 20,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t382140",
+"rekaman": {
+"41124857": -1,
+"41124891": -1,
+"41124899": -1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t382141",
+"rekaman": {
+"41124824": -1,
+"41124839": -1,
+"41124848": 1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t382143",
+"rekaman": {
+"41098166": -1,
+"41098169": -1,
+"41124801": -1
+},
+"jarak_cm": 12,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t382153",
+"rekaman": {
+"41097980": -1,
+"41097983": 1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t382298",
+"rekaman": {
+"41125867": -1,
+"41125872": -1,
+"41125886": -1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t382441",
+"rekaman": {
+"41125438": 1,
+"41125469": 1
+},
+"jarak_cm": 21,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t382638",
+"rekaman": {
+"41126681": 1,
+"41126683": 1,
+"41126684": 1
+},
+"jarak_cm": 19,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t382640",
+"rekaman": {
+"41126665": -1,
+"41126667": -1,
+"41126678": -1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t382835",
+"rekaman": {
+"41126739": 1,
+"41126742": 1,
+"41126744": 1
+},
+"jarak_cm": 56,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t382843",
+"rekaman": {
+"41126897": -1,
+"41126901": -1,
+"41126903": -1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t382962",
+"rekaman": {
+"41126550": -1,
+"41126554": 1,
+"41126559": 1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t383239",
+"rekaman": {
+"41126979": -1,
+"41126980": -1,
+"41126983": -1
+},
+"jarak_cm": 13,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t383373",
+"rekaman": {
+"41126786": -1,
+"41126790": 1,
+"41126792": -1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t385414",
+"rekaman": {
+"41165734": -1,
+"41165735": 1,
+"41165738": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t385660",
+"rekaman": {
+"41249060": -1,
+"41249063": -1,
+"41249065": -1
+},
+"jarak_cm": 25,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t402848",
+"rekaman": {
+"41291639": -1,
+"41291642": 1,
+"41291643": 1
+},
+"jarak_cm": 25,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t416411",
+"rekaman": {
+"41418140": -1,
+"41418142": -1
+},
+"jarak_cm": 15,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t421005",
+"rekaman": {
+"42444716": -1,
+"42444719": -1,
+"42444721": -1
+},
+"jarak_cm": 26,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t421010",
+"rekaman": {
+"42444709": -1,
+"42444711": -1,
+"42444712": -1
+},
+"jarak_cm": 20,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t421061",
+"rekaman": {
+"42444514": 1,
+"42444515": 1,
+"42444517": 1
+},
+"jarak_cm": 28,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t421063",
+"rekaman": {
+"42444511": -1,
+"42444512": 1,
+"42444513": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t421261",
+"rekaman": {
+"42444814": 1,
+"42444816": 1,
+"42444819": 1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t421386",
+"rekaman": {
+"42445444": 1,
+"42445445": 1,
+"42445451": 1
+},
+"jarak_cm": 29,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t421397",
+"rekaman": {
+"42444913": 1,
+"42444916": 1,
+"42444917": 1
+},
+"jarak_cm": 15,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t421648",
+"rekaman": {
+"42445071": -1,
+"42445072": -1,
+"42445075": -1
+},
+"jarak_cm": 45,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t421853",
+"rekaman": {
+"42445494": -1,
+"42445498": -1,
+"42445502": -1
+},
+"jarak_cm": 25,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t422203",
+"rekaman": {
+"42445775": 1,
+"42445781": 1,
+"42445783": 1,
+"42445785": -1
+},
+"jarak_cm": 50,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t422369",
+"rekaman": {
+"42897622": 1,
+"42897625": 1,
+"42897628": -1
+},
+"jarak_cm": 31,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t422516",
+"rekaman": {
+"42446495": 1,
+"42446497": 1,
+"42446498": 1
+},
+"jarak_cm": 20,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t422521",
+"rekaman": {
+"42446061": 1,
+"42446068": 1,
+"42446072": 1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t422551",
+"rekaman": {
+"42445922": -1,
+"42445924": -1,
+"42445927": -1
+},
+"jarak_cm": 31,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t423309",
+"rekaman": {
+"42897737": -1,
+"42897738": -1,
+"42897739": 1
+},
+"jarak_cm": 20,
+"dua_arti": false,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t423461",
+"rekaman": {
+"42897418": 1,
+"42897419": -1
+},
+"jarak_cm": 15,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t423605",
+"rekaman": {
+"42898094": -1,
+"42898097": 1,
+"42898098": -1
+},
+"jarak_cm": 23,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t423777",
+"rekaman": {
+"42898057": 1,
+"42898059": 1,
+"42898061": 1
+},
+"jarak_cm": 24,
+"dua_arti": false,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t423939",
+"rekaman": {
+"42898419": 1,
+"42898420": -1,
+"42898427": -1
+},
+"jarak_cm": 26,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t423980",
+"rekaman": {
+"42898120": -1,
+"42898123": -1,
+"42898125": 1
+},
+"jarak_cm": 27,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t426131",
+"rekaman": {
+"42898710": 1,
+"42898712": -1
+},
+"jarak_cm": 35,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t426247",
+"rekaman": {
+"42898189": -1,
+"42898191": -1,
+"42898195": 1
+},
+"jarak_cm": 23,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t426262",
+"rekaman": {
+"42898447": -1,
+"42898448": -1,
+"42898449": 1
+},
+"jarak_cm": 38,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t434638",
+"rekaman": {
+"42898936": 1,
+"42898937": 1,
+"42898938": 1
+},
+"jarak_cm": 19,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t434698",
+"rekaman": {
+"42898728": -1,
+"42898729": 1
+},
+"jarak_cm": 41,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t434702",
+"rekaman": {
+"42898714": 1,
+"42898715": 1,
+"42898716": 1
+},
+"jarak_cm": 28,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t434886",
+"rekaman": {
+"42899316": 1,
+"42899317": 1,
+"42899318": 1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t434902",
+"rekaman": {
+"42899263": -1,
+"42899264": 1
+},
+"jarak_cm": 20,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t434907",
+"rekaman": {
+"42899357": -1,
+"42899360": 1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t434908",
+"rekaman": {
+"42899352": 1,
+"42899353": -1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t434955",
+"rekaman": {
+"42899132": 1,
+"42899137": 1
+},
+"jarak_cm": 32,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t435325",
+"rekaman": {
+"42899211": -1,
+"42899214": -1,
+"42899215": -1
+},
+"jarak_cm": 32,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t435326",
+"rekaman": {
+"42899305": 1,
+"42899312": -1,
+"42899313": -1
+},
+"jarak_cm": 25,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t435345",
+"rekaman": {
+"42899550": 1,
+"42899559": 1,
+"42899562": 1
+},
+"jarak_cm": 40,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t435929",
+"rekaman": {
+"42899912": -1,
+"42899913": -1,
+"42899916": -1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t435933",
+"rekaman": {
+"42923228": 1,
+"42923229": -1,
+"42923232": 1
+},
+"jarak_cm": 9,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t437159",
+"rekaman": {
+"43649680": 1,
+"43649681": 1,
+"43649685": 1
+},
+"jarak_cm": 20,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t437165",
+"rekaman": {
+"43649613": -1,
+"43649614": -1,
+"43649615": -1
+},
+"jarak_cm": 18,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t437298",
+"rekaman": {
+"43649754": 1,
+"43649755": 1,
+"43649756": 1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t437427",
+"rekaman": {
+"43828252": -1,
+"43828253": -1,
+"43828254": -1
+},
+"jarak_cm": 13,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t437520",
+"rekaman": {
+"43828455": -1,
+"43828456": -1,
+"43828457": -1
+},
+"jarak_cm": 12,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t437709",
+"rekaman": {
+"43828390": -1,
+"43828391": 1,
+"43828393": -1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t437761",
+"rekaman": {
+"43828571": 1,
+"43828572": 1,
+"43828576": -1
+},
+"jarak_cm": 19,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t437983",
+"rekaman": {
+"43896038": 1,
+"43896042": 1,
+"43896043": 1
+},
+"jarak_cm": 27,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t438026",
+"rekaman": {
+"43896018": 1,
+"43896019": 1,
+"43896020": 1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t438101",
+"rekaman": {
+"43896251": -1,
+"43896252": -1,
+"43896256": 1
+},
+"jarak_cm": 17,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t438109",
+"rekaman": {
+"43896223": 1,
+"43896224": 1,
+"43896229": 1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t438359",
+"rekaman": {
+"43896461": 1,
+"43896466": -1,
+"43896469": 1
+},
+"jarak_cm": 29,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t438415",
+"rekaman": {
+"43896556": 1,
+"43896558": 1
+},
+"jarak_cm": 17,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t438794",
+"rekaman": {
+"44358238": 1,
+"44358241": 1,
+"44358243": 1
+},
+"jarak_cm": 31,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t438795",
+"rekaman": {
+"44358230": -1,
+"44358234": -1,
+"44358235": -1
+},
+"jarak_cm": 29,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t438802",
+"rekaman": {
+"44358256": 1,
+"44358257": 1,
+"44358258": 1,
+"44358259": 1
+},
+"jarak_cm": 28,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t438803",
+"rekaman": {
+"44358204": 1,
+"44358207": 1,
+"44358212": -1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t455339",
+"rekaman": {
+"44358418": -1,
+"44358419": -1,
+"44358422": -1
+},
+"jarak_cm": 34,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t464747",
+"rekaman": {
+"44796244": 1,
+"44796245": -1,
+"44796246": -1
+},
+"jarak_cm": 20,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t464762",
+"rekaman": {
+"44358700": 1,
+"44358707": -1,
+"44358710": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t464977",
+"rekaman": {
+"44796450": -1,
+"44796451": -1,
+"44796455": -1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t464982",
+"rekaman": {
+"44796481": 1,
+"44796483": 1,
+"44796484": 1
+},
+"jarak_cm": 14,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t466433",
+"rekaman": {
+"45260889": -1,
+"45260890": -1,
+"45260891": -1,
+"45260892": -1,
+"45260895": -1
+},
+"jarak_cm": 24,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t466835",
+"rekaman": {
+"47331604": -1,
+"47331606": -1,
+"47331607": -1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t466876",
+"rekaman": {
+"47331558": -1,
+"47331560": -1,
+"47331561": -1
+},
+"jarak_cm": 34,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t466906",
+"rekaman": {
+"47331619": -1,
+"47331621": -1,
+"47331622": -1
+},
+"jarak_cm": 14,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t467166",
+"rekaman": {
+"47333369": 1,
+"47333370": 1,
+"47333372": 1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t467254",
+"rekaman": {
+"47331793": 1,
+"47331795": 1,
+"47331796": 1
+},
+"jarak_cm": 23,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t467357",
+"rekaman": {
+"47333862": -1,
+"47333863": 1,
+"47333864": 1,
+"47333865": 1
+},
+"jarak_cm": 13,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t468093",
+"rekaman": {
+"47334399": 1,
+"47334400": 1,
+"47334403": 1
+},
+"jarak_cm": 16,
+"dua_arti": false,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t468107",
+"rekaman": {
+"47334480": 1,
+"47334482": 1,
+"47334483": 1
+},
+"jarak_cm": 29,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t468111",
+"rekaman": {
+"47334544": -1,
+"47334547": -1,
+"47334548": -1
+},
+"jarak_cm": 21,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t468282",
+"rekaman": {
+"47331279": -1,
+"47331281": -1,
+"47331283": -1
+},
+"jarak_cm": 31,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t468283",
+"rekaman": {
+"47431088": -1,
+"47431090": -1,
+"47431091": 1,
+"47431092": -1
+},
+"jarak_cm": 14,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t468479",
+"rekaman": {
+"45261662": -1,
+"45261665": -1,
+"45261666": -1
+},
+"jarak_cm": 48,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t469268",
+"rekaman": {
+"47332757": -1,
+"47332758": -1,
+"47332759": -1
+},
+"jarak_cm": 27,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t469269",
+"rekaman": {
+"47332698": -1,
+"47332703": -1,
+"47332704": -1
+},
+"jarak_cm": 29,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t469411",
+"rekaman": {
+"47333205": 1,
+"47333206": 1,
+"47333209": 1
+},
+"jarak_cm": 15,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t469424",
+"rekaman": {
+"47333122": 1,
+"47333125": -1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t469447",
+"rekaman": {
+"47333164": 1,
+"47333165": 1,
+"47333166": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t469459",
+"rekaman": {
+"47332986": -1,
+"47332987": -1,
+"47332988": -1
+},
+"jarak_cm": 21,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t469619",
+"rekaman": {
+"47115129": -1,
+"47115131": -1,
+"47115132": -1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t469650",
+"rekaman": {
+"47333561": -1,
+"47333562": -1,
+"47333564": -1
+},
+"jarak_cm": 24,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t469792",
+"rekaman": {
+"47430971": 1,
+"47430974": 1,
+"47430975": 1
+},
+"jarak_cm": 17,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t469804",
+"rekaman": {
+"47334151": -1,
+"47334152": 1,
+"47334153": -1,
+"47334154": -1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t469825",
+"rekaman": {
+"47334066": 1,
+"47334069": 1,
+"47334070": 1
+},
+"jarak_cm": 22,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t469835",
+"rekaman": {
+"47334130": -1,
+"47334131": -1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470039",
+"rekaman": {
+"47115255": -1,
+"47115256": -1,
+"47115258": -1
+},
+"jarak_cm": 28,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470111",
+"rekaman": {
+"47334193": 1,
+"47334194": 1,
+"47334195": 1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470315",
+"rekaman": {
+"47429688": 1,
+"47429689": 1
+},
+"jarak_cm": 47,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470329",
+"rekaman": {
+"47331139": 1,
+"47331140": 1,
+"47331143": 1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470493",
+"rekaman": {
+"47331495": 1,
+"47331496": 1,
+"47331498": 1
+},
+"jarak_cm": 24,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470499",
+"rekaman": {
+"47331388": 1,
+"47331390": 1,
+"47331393": 1
+},
+"jarak_cm": 31,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470511",
+"rekaman": {
+"47115517": -1,
+"47115518": 1,
+"47115519": 1
+},
+"jarak_cm": 23,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470515",
+"rekaman": {
+"47115442": -1,
+"47115448": -1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470804",
+"rekaman": {
+"47115619": 1,
+"47115621": 1,
+"47115623": 1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470863",
+"rekaman": {
+"47331945": 1,
+"47331946": 1,
+"47331947": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470866",
+"rekaman": {
+"47331813": 1,
+"47331815": -1,
+"47331818": 1,
+"47331819": 1
+},
+"jarak_cm": 15,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470867",
+"rekaman": {
+"47430100": -1,
+"47430101": -1,
+"47430103": -1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470877",
+"rekaman": {
+"47331804": 1,
+"47331812": -1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470997",
+"rekaman": {
+"47430189": -1,
+"47430192": -1,
+"47430193": -1
+},
+"jarak_cm": 13,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t470998",
+"rekaman": {
+"47204271": -1,
+"47204274": -1,
+"47204275": -1
+},
+"jarak_cm": 25,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471002",
+"rekaman": {
+"47430326": -1,
+"47430327": -1,
+"47430328": -1
+},
+"jarak_cm": 21,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471024",
+"rekaman": {
+"47430167": -1,
+"47430168": -1,
+"47430169": -1
+},
+"jarak_cm": 22,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471027",
+"rekaman": {
+"47332113": -1,
+"47332115": -1,
+"47332116": -1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471032",
+"rekaman": {
+"47332107": -1,
+"47332109": -1
+},
+"jarak_cm": 13,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471156",
+"rekaman": {
+"47430408": -1,
+"47430410": -1,
+"47430414": -1
+},
+"jarak_cm": 47,
+"dua_arti": false,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471176",
+"rekaman": {
+"47332161": 1,
+"47332162": 1,
+"47332167": 1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471200",
+"rekaman": {
+"47430427": -1,
+"47430428": 1
+},
+"jarak_cm": 20,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471304",
+"rekaman": {
+"47204493": 1,
+"47204494": 1,
+"47204499": 1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t471677",
+"rekaman": {
+"47895187": -1,
+"47895191": -1,
+"47895192": -1
+},
+"jarak_cm": 15,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t472030",
+"rekaman": {
+"47332415": 1,
+"47332417": -1,
+"47332418": 1
+},
+"jarak_cm": 29,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t472035",
+"rekaman": {
+"47204680": 1,
+"47204682": 1,
+"47204686": 1
+},
+"jarak_cm": 25,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t472076",
+"rekaman": {
+"47430565": 1,
+"47430566": 1,
+"47430568": 1
+},
+"jarak_cm": 47,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t472306",
+"rekaman": {
+"47204813": -1,
+"47204816": -1,
+"47204818": -1
+},
+"jarak_cm": 39,
+"dua_arti": false,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t472310",
+"rekaman": {
+"47430690": -1,
+"47430692": 1,
+"47430694": -1
+},
+"jarak_cm": 8,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t472583",
+"rekaman": {
+"47430773": -1,
+"47430776": 1,
+"47430777": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t472626",
+"rekaman": {
+"47332591": 1,
+"47332592": -1,
+"47332593": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t472634",
+"rekaman": {
+"47332557": 1,
+"47332558": 1,
+"47332561": 1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t478016",
+"rekaman": {
+"47204874": -1,
+"47204876": -1,
+"47204877": -1
+},
+"jarak_cm": 23,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t478018",
+"rekaman": {
+"47204920": -1,
+"47204921": 1
+},
+"jarak_cm": 25,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t478025",
+"rekaman": {
+"47895446": -1,
+"47895448": -1,
+"47895449": -1
+},
+"jarak_cm": 15,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t481477",
+"rekaman": {
+"47669909": 1,
+"47669911": -1,
+"47669913": -1
+},
+"jarak_cm": 32,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t481480",
+"rekaman": {
+"47431169": -1,
+"47431170": -1
+},
+"jarak_cm": 30,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t481492",
+"rekaman": {
+"47334735": -1,
+"47334736": -1,
+"47334737": -1
+},
+"jarak_cm": 13,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t481494",
+"rekaman": {
+"47334649": 1,
+"47334652": 1,
+"47334655": 1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t481523",
+"rekaman": {
+"47334627": -1,
+"47334628": -1,
+"47334629": -1
+},
+"jarak_cm": 23,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t481542",
+"rekaman": {
+"47334693": -1,
+"47334694": -1,
+"47334696": -1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t481770",
+"rekaman": {
+"47334808": -1,
+"47334809": -1,
+"47334810": -1,
+"47334817": -1
+},
+"jarak_cm": 18,
+"dua_arti": false,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t481781",
+"rekaman": {
+"47334890": 1,
+"47334891": 1,
+"47334892": -1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t481801",
+"rekaman": {
+"47334767": -1,
+"47334768": -1,
+"47334770": -1
+},
+"jarak_cm": 14,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t481802",
+"rekaman": {
+"47334849": -1,
+"47334850": 1,
+"47334853": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482090",
+"rekaman": {
+"47669978": 1,
+"47669980": -1,
+"47669984": -1
+},
+"jarak_cm": 21,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482091",
+"rekaman": {
+"47334920": 1,
+"47334921": 1
+},
+"jarak_cm": 26,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482095",
+"rekaman": {
+"47895718": 1,
+"47895719": 1,
+"47895720": 1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482134",
+"rekaman": {
+"47895661": -1,
+"47895662": 1,
+"47895666": -1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482470",
+"rekaman": {
+"47670179": 1,
+"47670182": 1,
+"47670183": 1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482474",
+"rekaman": {
+"47670122": 1,
+"47670124": 1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482587",
+"rekaman": {
+"47895909": 1,
+"47895910": 1,
+"47895911": 1
+},
+"jarak_cm": 14,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482609",
+"rekaman": {
+"47895978": 1,
+"47895979": 1,
+"47895983": 1
+},
+"jarak_cm": 11,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t482617",
+"rekaman": {
+"47895876": 1,
+"47895877": 1,
+"47895879": 1
+},
+"jarak_cm": 17,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t482621",
+"rekaman": {
+"47895946": 1,
+"47895951": 1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t482880",
+"rekaman": {
+"48017974": -1,
+"48017977": 1,
+"48017978": 1
+},
+"jarak_cm": 34,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483076",
+"rekaman": {
+"48018249": -1,
+"48018250": -1,
+"48018252": -1
+},
+"jarak_cm": 21,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483088",
+"rekaman": {
+"48018291": -1,
+"48018295": -1,
+"48018296": -1
+},
+"jarak_cm": 15,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483107",
+"rekaman": {
+"48018067": -1,
+"48018068": 1,
+"48018069": -1,
+"48018071": -1
+},
+"jarak_cm": 26,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483244",
+"rekaman": {
+"48458249": 1,
+"48458251": 1,
+"48458252": 1
+},
+"jarak_cm": 24,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483253",
+"rekaman": {
+"48018164": -1,
+"48018165": -1,
+"48018166": -1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t483297",
+"rekaman": {
+"48018404": -1,
+"48018405": -1,
+"48018407": -1
+},
+"jarak_cm": 14,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483303",
+"rekaman": {
+"48018542": 1,
+"48018544": 1,
+"48018545": 1
+},
+"jarak_cm": 21,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483320",
+"rekaman": {
+"48018451": -1,
+"48018455": -1,
+"48018456": -1
+},
+"jarak_cm": 16,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483322",
+"rekaman": {
+"48018311": 1,
+"48018312": 1,
+"48018315": 1
+},
+"jarak_cm": 40,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483616",
+"rekaman": {
+"48018613": -1,
+"48018616": -1,
+"48018617": -1
+},
+"jarak_cm": 24,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483974",
+"rekaman": {
+"48018851": 1,
+"48018853": 1,
+"48018855": 1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t483978",
+"rekaman": {
+"48018932": 1,
+"48018935": -1,
+"48018937": -1
+},
+"jarak_cm": 23,
+"dua_arti": false,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "t483979",
+"rekaman": {
+"48018844": -1,
+"48018845": 1,
+"48018846": -1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t484248",
+"rekaman": {
+"48458617": 1,
+"48458618": 1,
+"48458621": 1
+},
+"jarak_cm": 12,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t484262",
+"rekaman": {
+"48458607": -1,
+"48458610": -1,
+"48458612": -1,
+"48458614": -1
+},
+"jarak_cm": 24,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t484266",
+"rekaman": {
+"48458597": -1,
+"48458599": -1,
+"48458602": -1
+},
+"jarak_cm": 26,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "t484562",
+"rekaman": {
+"48458713": 1,
+"48458714": 1,
+"48458716": 1,
+"48458717": 1,
+"48458719": 1
+},
+"jarak_cm": 13,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v421845",
+"rekaman": {
+"42444953": -1,
+"42444954": -1,
+"42444955": -1
+},
+"jarak_cm": 9,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v435340",
+"rekaman": {
+"42899720": 1,
+"42899723": 1
+},
+"jarak_cm": 18,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v435735",
+"rekaman": {
+"42899725": 1,
+"42899726": -1
+},
+"jarak_cm": 12,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v468073",
+"rekaman": {
+"45261587": -1,
+"45261588": -1,
+"45261594": -1
+},
+"jarak_cm": 17,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v469319",
+"rekaman": {
+"47331336": 1,
+"47331337": 1,
+"47331339": 1
+},
+"jarak_cm": 12,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v470507",
+"rekaman": {
+"47430047": -1,
+"47430048": 1,
+"47430051": 1
+},
+"jarak_cm": 14,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v470508",
+"rekaman": {
+"47430043": -1,
+"47430045": -1
+},
+"jarak_cm": 14,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v470652",
+"rekaman": {
+"47115469": 1,
+"47115473": 1,
+"47115474": -1
+},
+"jarak_cm": 30,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v482083",
+"rekaman": {
+"47895552": 1,
+"47895554": 1,
+"47895556": 1
+},
+"jarak_cm": 10,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+},
+{
+"kamar_mandi": "v483311",
+"rekaman": {
+"48018382": 1,
+"48018386": -1,
+"48018387": -1
+},
+"jarak_cm": 8,
+"dua_arti": true,
+"baru": false,
+"denah_pernah_dilihat": true
+},
+{
+"kamar_mandi": "v483964",
+"rekaman": {
+"48018957": -1,
+"48018960": 1,
+"48018962": 1
+},
+"jarak_cm": 47,
+"dua_arti": true,
+"baru": true,
+"denah_pernah_dilihat": false
+}
+]

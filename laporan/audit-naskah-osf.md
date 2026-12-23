@@ -1,6 +1,6 @@
 # Audit naskah OSF
 
-Ini ringkasan audit atas naskah pendaftaran penelitian utama. Naskahnya belum didaftarkan, dan belum ada di repo ini.
+Ini ringkasan audit atas naskah pendaftaran penelitian utama. Naskah itu tidak jadi didaftarkan di OSF. Isinya, setelah diperbaiki, menjadi `penelitian-utama/ATURAN.md`.
 
 Putusan: boleh didaftarkan setelah perbaikan. Ada 2 temuan FATAL, 11 SERIUS, dan 9 MINOR. Dilakukan sesi AI terpisah pada 23 Desember 2026. Temuan yang paling penting kucek ulang sendiri, dan semuanya benar. Sesudah diperbaiki, auditornya mengecek lagi: tidak ada FATAL yang tersisa, dan ada lima temuan baru.
 
