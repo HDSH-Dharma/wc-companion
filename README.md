@@ -31,7 +31,7 @@ Cara membacanya dengan hati-hati:
 
 - Batas atas 95% untuk kesalahan Opus masih 13% di uji 3 dan 11% di uji 4, jadi sampelnya belum cukup besar.
 - Di uji 3, kunci ukurannya goyah di dekat batas. Pada 26 dari 63 kamar mandi yang ukurannya 45 sampai 75 cm, keputusan "cukup" berubah kalau memakai rekaman lain.
-- "Cukup" di sini berarti ada tempat berdiri sepanjang 50 cm. Itu lebih longgar daripada percobaan yang menjadi dasar batasnya. Dengan arti yang ketat, cuma 10% kamar mandi punya 55 cm, bukan 39%, dan 17 dari 59 jawaban Opus menjadi salah bilang cukup. Arti mana yang benar belum diputuskan.
+- "Cukup" di sini berarti ada tempat berdiri sepanjang 50 cm. Itu lebih longgar daripada percobaan yang menjadi dasar batasnya. Dengan arti yang ketat, 7 sampai 24% kamar mandi punya 55 cm, dan Opus salah bilang cukup 5 dari 42. Arti ketat itulah yang dipakai mulai uji 5 (alasannya di `laporan/uji-4.md`).
 - Satu ruangan terhitung dua kali (`t423956` dan `t423964`). Kalau salah satunya dibuang, Sonnet bisa lolos di ulangan pertama.
 - Uji 1 tidak lolos, dan uji 2 dibatalkan karena kunci ukurannya terbukti lemah. Keduanya tetap disimpan di sini.
 

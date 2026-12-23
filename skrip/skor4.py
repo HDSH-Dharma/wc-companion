@@ -1,4 +1,5 @@
 # Hitung ulang jawaban AI dari uji 3 dengan kunci yang stabil di semua rekaman
+# Bagian "ketat" di sini memakai ukuran lama yang ternyata salah; lihat koreksi di laporan/uji-4.md
 import json,math
 from collections import Counter,defaultdict
 U3,U4='data/uji3/','data/uji4/'; BATAS=(55,75); BUANG={'t423956','t423964'}
