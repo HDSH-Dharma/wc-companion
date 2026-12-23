@@ -1,0 +1,14 @@
+# Uji orang awam (dikunci 23 Des 2026, sebelum ada orang yang mengisi)
+- Foto: 28 ruangan yang keputusannya sama di semua rekaman menurut arti longgar, tanpa ruangan kembar. Fotonya sama dengan yang diberikan ke AI di uji 3. Isi pertanyaannya juga sama, tetapi dalam bahasa Indonesia, dengan gambar penjelas, dan tanpa menebak angka cm. Urutannya diacak untuk tiap orang.
+- Kasus: 13 ruangan tidak cukup untuk 55 dan 75 cm, 4 cukup 55 saja, 11 cukup keduanya. Jadi 56 keputusan: 30 tidak cukup, 26 cukup.
+- Peserta: minimal 10 orang dewasa yang belum pernah melihat garis ukurnya. Pemilik proyek tidak ikut. Nama tidak dicatat.
+- Ukuran utama: jumlah keputusan yakin dan benar dari 56. Ukuran kedua: salah bilang cukup dari 30. Ragu dihitung tidak benar, tetapi juga bukan salah cukup.
+- Jawaban yang tidak dipakai (jumlahnya tetap dilaporkan): selesai di bawah 90 detik, lebih dari separuh "tidak yakin", atau benar di bawah 60% pada foto mudah. Foto mudah adalah yang semua rekamannya di bawah 35 cm atau di atas 110 cm. Saringan ini membuang orang yang asal menjawab, jadi hanya bisa mempersulit AI, bukan menolongnya. Minimal 10 orang dihitung sesudah disaring.
+- Pembanding AI: Opus ulangan 1.
+- Putusan:
+  - IDE GUGUR kalau orang yang di tengah (median) sama banyak atau lebih banyak benarnya daripada Opus DAN salah cukupnya paling banyak 3 dari 30 (10%, batas yang sama dengan syarat AI). Versi pertama menulis "tidak lebih banyak dari Opus"; diganti sebelum ada peserta, karena Opus 0 sehingga ide hampir mustahil gugur.
+  - IDE LANJUT kalau Opus unggul dari rata-rata orang, diuji per ruangan (balik tanda acak, p<0,05), DAN salah cukupnya tidak lebih banyak dari orang yang di tengah.
+  - Selain itu BELUM JELAS: tambah orang atau foto, jangan disimpulkan.
+- Kalau nanti arti ketat yang dipakai, hanya 30 keputusan "tidak cukup" yang tetap berlaku, dan bagian "cukup" harus diulang dengan foto baru.
+- Kenapa arti longgar yang dipakai: menurut aturan "pasti" di ATURAN.md, cuma 2 keputusan "cukup" yang tersisa di sampel, terlalu sedikit untuk dibandingkan. Ini diputuskan sesudah kunci baru dihitung, tetapi sebelum ada orang yang mengisi.
+- Batasan: AI menjawab 17 sampai 18 foto per sesi dan melihat semua foto sekaligus, sedangkan orang melihat satu per satu.

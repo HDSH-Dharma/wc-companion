@@ -6,3 +6,6 @@ data/uji*/foto*/
 *.ply
 *.mov
 .DS_Store
+*.npz
+data/uji4/kembar*.png
+data/uji4/peta_teman.json
