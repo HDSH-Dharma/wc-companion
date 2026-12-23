@@ -6,7 +6,7 @@ Penelitian awal: bisakah AI menilai dari satu foto apakah ada cukup tempat bagi 
 
 Pertanyaan ini berpotensi relevan bagi penyandang spina bifida dan orang lain yang butuh bantuan di toilet, terutama ketika yang tersedia sebelum datang hanya foto.
 
-> Status: rancangan versi 6 **siap dengan perbaikan** menurut audit terakhir (`laporan/audit-versi-6.md`), tanpa temuan fatal. Perbaikannya sudah masuk ke `laporan/rancangan.md`, tetapi belum diaudit lagi. Penelitian utamanya belum dijalankan, jadi jangan dipakai mengambil keputusan nyata.
+> Status: rancangan versi 6 sudah diperbaiki setelah dua audit (`laporan/audit-versi-6.md` dan `laporan/audit-naskah-osf.md`). Audit yang kedua menemukan dua kesalahan fatal di naskah pendaftarannya, dan auditornya sudah mengecek perbaikannya. Penelitian utamanya belum dijalankan, jadi jangan dipakai mengambil keputusan nyata.
 
 ## Hasil sejauh ini
 
@@ -50,7 +50,7 @@ Cara membacanya dengan hati-hati:
 
 ## Isi
 
-- `laporan/`: rancangan penelitian, laporan kelima uji, tiga audit, dan log bacaan.
+- `laporan/`: rancangan penelitian, laporan kelima uji, empat audit, dan log bacaan.
 - `data/uji1`, `data/uji2`, `data/uji3`: aturan yang dikunci sebelum AI menjawab, kunci ukuran, jawaban AI, dan penilaian manusia.
 - `data/uji4`: ukuran semua rekaman dengan dua arti "cukup", ruangan kembar, dan aturan pembanding orang awam.
 - `data/uji5`: aturan, kunci, penilaian manusia, dan jawaban AI dengan arti yang ketat.

@@ -6,7 +6,7 @@ Putusan: Opus dan Sonnet lolos ketiga syarat di kedua ulangan. Dilakukan 23 Dese
 
 - Cukup berarti lantai di samping dudukan kloset kosong seluruhnya: lebar 60 cm, panjang 70 cm. Dasarnya di `uji-4.md`.
 - 50 foto dicek satu pemeriksa tanpa diberi tahu ukuran mesin. Keduanya sepakat di 42 dari 49 foto yang bisa dinilai.
-- Dipakai 41 foto: 16 cukup, 14 jebakan (sekilas lega, tetapi ada penghalang), dan 11 sempit.
+- Dipakai 41 foto: 16 cukup, 14 jebakan (sekilas lega, tetapi ada penghalang), dan 11 sempit. Jebakan hanya terhalang menurut arti ketat. Kalau yang wajib kosong cuma serong depan kloset, semuanya cukup.
 
 ## Hasil
 
@@ -18,6 +18,7 @@ Putusan: Opus dan Sonnet lolos ketiga syarat di kedua ulangan. Dilakukan 23 Dese
 ## Yang harus diingat
 
 - Kaca shower adalah titik buta. Di dua foto yang areanya tertutup kaca, Opus dan Sonnet sama-sama bilang cukup. Ukuran mesin juga tertipu, dan hanya pemeriksa manusia yang menangkapnya.
+- Pemeriksa hanya menilai satu sisi kloset, dan 50 foto selesai kurang dari 3 menit. Jadi kuncinya belum teliti, dan di penelitian utama fotonya diperiksa ulang dua kali.
 - Foto yang dipakai hanya yang disepakati pemeriksa dan mesin, jadi lebih jelas daripada foto sehari-hari. Kalau semua yang terhalang menurut pemeriksa dihitung, termasuk yang berkaca, Opus salah 2 dari 28 dan Sonnet 3 dari 28.
 - 25 kasus masih sedikit. Kalau kesalahan Opus sebenarnya setinggi batas atasnya, di rumah biasa jawaban "cukup" hanya benar 29 sampai 64%, karena yang cukup memang jarang (6 sampai 22%).
 - Dari 16 kamar mandi yang cukup, 12 pernah dipakai di uji 1 sampai 3, dengan foto dan pertanyaan lain.
