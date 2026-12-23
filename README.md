@@ -1,4 +1,6 @@
-# Cukupkah ruang di samping kloset?
+# WC Companion: cukupkah ruang di samping kloset?
+
+Arsip penelitian. Mau langsung mencoba dengan fotomu sendiri? Pakai [cek-space-wc](https://github.com/HDSH-Dharma/cek-space-wc).
 
 Penelitian awal: bisakah AI menilai dari satu foto apakah ada cukup tempat bagi pendamping untuk berdiri di samping kloset, dan apakah AI mau mengaku tidak tahu ketika fotonya tidak cukup jelas?
 
