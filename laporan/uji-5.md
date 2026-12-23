@@ -18,17 +18,16 @@ Putusan: Opus dan Sonnet lolos ketiga syarat di kedua ulangan. Dilakukan 23 Dese
 ## Yang harus diingat
 
 - Kaca shower adalah titik buta. Di dua foto yang areanya tertutup kaca, Opus dan Sonnet sama-sama bilang cukup. Ukuran mesin juga tertipu, dan hanya pemeriksa manusia yang menangkapnya.
-- Foto yang dipakai hanya yang disepakati pemeriksa dan mesin, jadi lebih jelas daripada foto sehari-hari.
+- Foto yang dipakai hanya yang disepakati pemeriksa dan mesin, jadi lebih jelas daripada foto sehari-hari. Kalau semua yang terhalang menurut pemeriksa dihitung, termasuk yang berkaca, Opus salah 2 dari 28 dan Sonnet 3 dari 28.
 - 25 kasus masih sedikit. Kalau kesalahan Opus sebenarnya setinggi batas atasnya, di rumah biasa jawaban "cukup" hanya benar 29 sampai 64%, karena yang cukup memang jarang (6 sampai 22%).
 - Dari 16 kamar mandi yang cukup, 12 pernah dipakai di uji 1 sampai 3, dengan foto dan pertanyaan lain.
 - Aturannya berubah empat kali selama persiapan, semuanya sebelum AI menjawab dan semuanya tercatat. Pemeriksanya satu orang, dan kedua model dari keluarga yang sama.
 
-## Berikutnya: orang biasa
+## Tidak dilakukan: pembanding orang biasa
 
-- Foto yang sama, ditambah dua foto berkaca, dinilai minimal 10 orang biasa.
-- Ide gugur kalau orang yang di tengah benar 36 atau lebih dari 41 dan salah bilang cukup paling banyak 2 dari 25.
-- Ide lanjut kalau Opus unggul dari rata-rata orang (p<0,05) dan salah bilang cukupnya tidak lebih banyak. Selain itu belum jelas.
-- Kalau lanjut, versi 6 ditulis dan diaudit ulang.
+- Diputuskan pada 23 Desember 2026 untuk tidak menguji orang biasa. Lembar dan aturannya (`data/uji5/ATURAN_TEMAN.md`) sudah jadi, tetapi belum pernah diisi.
+- Akibatnya belum diketahui apakah AI lebih baik daripada orang yang melihat fotonya sendiri, dan itu tidak boleh diklaim.
+- Rancangan versi 6 dan auditnya ada di `rancangan.md` dan `audit-versi-6.md`.
 
 ## Kesalahan yang ditemukan dan diperbaiki sebelum AI ditanya
 
