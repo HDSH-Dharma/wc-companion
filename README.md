@@ -4,7 +4,7 @@ Arsip penelitian. Mau langsung mencoba dengan fotomu sendiri? Pakai [cek-space-w
 
 Penelitian awal: bisakah AI menilai dari satu foto apakah ada cukup tempat bagi pendamping untuk berdiri di samping kloset, dan apakah AI mau mengaku tidak tahu ketika fotonya tidak cukup jelas?
 
-Pertanyaan ini penting bagi penyandang spina bifida dan orang lain yang butuh bantuan di toilet, terutama ketika yang tersedia sebelum datang hanya foto.
+Pertanyaan ini berpotensi relevan bagi penyandang spina bifida dan orang lain yang butuh bantuan di toilet, terutama ketika yang tersedia sebelum datang hanya foto.
 
 > Status: rancangan versi 6 **siap dengan perbaikan** menurut audit terakhir (`laporan/audit-versi-6.md`), tanpa temuan fatal. Perbaikannya sudah masuk ke `laporan/rancangan.md`, tetapi belum diaudit lagi. Penelitian utamanya belum dijalankan, jadi jangan dipakai mengambil keputusan nyata.
 
