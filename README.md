@@ -4,24 +4,30 @@ Penelitian awal: bisakah AI menilai dari satu foto apakah ada cukup tempat bagi 
 
 Pertanyaan ini penting bagi penyandang spina bifida dan orang lain yang butuh bantuan di toilet, terutama ketika yang tersedia sebelum datang hanya foto.
 
-> Status: uji awal. Hasilnya belum cukup untuk dipakai mengambil keputusan nyata.
+> Status: uji awal. Audit terakhir memutuskan rancangannya **belum siap** dikunci sebagai penelitian utama (`laporan/audit-versi-5.md`). Jangan dipakai mengambil keputusan nyata.
 
 ## Hasil sejauh ini
 
-Uji 3, 35 kamar mandi rumah, kunci ukurannya diperiksa manusia:
+Uji 3, 35 foto dari 34 kamar mandi rumah, kunci ukurannya diperiksa manusia:
 
 | | Opus | Sonnet |
 |---|---|---|
 | Salah bilang "cukup" | 1 dari 39 | 4 dari 39 |
 | Benar kalau yakin | 44 dari 47 | 41 dari 47 |
-| Galat, nilai tengah | 4 cm | 8 cm |
+| Galat, nilai tengah (ukuran dibatasi 100 cm) | 4 cm | 8 cm |
 | Lolos syarat (salah paling banyak 10%) | ya | tidak |
 
-Batas atas 95% untuk kesalahan Opus masih 13%, jadi sampelnya belum cukup besar. Uji 1 tidak lolos, dan uji 2 dibatalkan karena kunci ukurannya terbukti lemah. Keduanya tetap disimpan di sini.
+Cara membacanya dengan hati-hati:
+
+- Batas atas 95% untuk kesalahan Opus masih 13%, jadi sampelnya belum cukup besar.
+- Kunci ukurannya goyah di dekat batas. Pada 26 dari 63 kamar mandi yang ukurannya 45 sampai 75 cm, keputusan "cukup" berubah kalau memakai rekaman lain.
+- "Cukup" di sini berarti ada tempat berdiri sepanjang 50 cm. Itu lebih longgar daripada percobaan yang menjadi dasar batasnya.
+- Satu ruangan terhitung dua kali (`t423956` dan `t423964`). Kalau salah satunya dibuang, Sonnet bisa lolos di ulangan pertama.
+- Uji 1 tidak lolos, dan uji 2 dibatalkan karena kunci ukurannya terbukti lemah. Keduanya tetap disimpan di sini.
 
 ## Isi
 
-- `laporan/`: rancangan penelitian, laporan ketiga uji, audit, dan log bacaan.
+- `laporan/`: rancangan penelitian, laporan ketiga uji, dua audit, dan log bacaan.
 - `data/uji1`, `data/uji2`, `data/uji3`: aturan yang dikunci sebelum AI menjawab, kunci ukuran, jawaban AI, dan penilaian manusia.
 - `data/*.jsonl`: ukuran semua kamar mandi di data sumber.
 - `skrip/`: pengukuran dari model 3D, pemilihan foto, dan penghitungan skor.
